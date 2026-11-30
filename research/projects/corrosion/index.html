@@ -79,6 +79,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -101,11 +102,11 @@
     <p class="hero-lede">COMSOL electrochemical transport model coupling aqueous CO₂ chemistry, Nernst–Planck species transport, electrode kinetics and corrosion-rate prediction at the steel–electrolyte interface.</p>
   </div>
 </section>
-<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../media/corrosion-poster.jpg"><source src="../../../media/co2-corrosion.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
+<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../covers/corrosion.jpg"><source src="../../../media/co2-corrosion.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>This project studies CO₂-induced corrosion of carbon steel with a multiphysics electrochemical model in COMSOL 6.3. The model represents a thin electrolyte diffusion layer next to the steel surface and couples CO₂/water chemistry with species transport and anodic/cathodic electrode reactions to calculate corrosion current and convert it into an engineering penetration rate.</p>
       <p>I represented the near-wall electrolyte as a one-dimensional 50 µm diffusion layer and used the Tertiary Current Distribution, Nernst–Planck interface. The chemistry includes dissolved CO₂, carbonic acid, bicarbonate, H⁺, OH⁻ and Fe²⁺. Anodic iron dissolution and cathodic hydrogen reduction are coupled to transport, while Faraday’s law converts corrosion current density into steel penetration rate. A parametric sweep evaluates pressure and temperature effects.</p>
       <p>The model predicts a strong increase in corrosion rate with both CO₂ pressure and temperature across the investigated range. At approximately 3 bar CO₂, the documented values are around 0.5 mm/year at 20 °C, 1.3 mm/year at 50 °C and 2.6–2.7 mm/year at 80 °C. The simulation also resolves local chemistry and concentration gradients that explain why bulk and surface conditions can differ.</p>
@@ -119,7 +120,7 @@
     </div>
   </div>
 </section>
-<section class="videos" aria-labelledby="mv-title"><div class="wrap"><h2 id="mv-title" class="section-title">More videos.</h2><ul class="video-grid"><li><figure><video controls playsinline preload="metadata" poster="../../../media/video/clip-li-corrosion.jpg"><source src="../../../media/video/clip-li-corrosion.mp4" type="video/mp4"></video><figcaption>CO₂ corrosion model in COMSOL</figcaption></figure></li></ul></div></section>
+<section class="videos" aria-labelledby="mv-title"><div class="wrap"><h2 id="mv-title" class="section-title">More videos.</h2><ul class="video-grid" data-reveal><li><figure><video controls playsinline preload="metadata" poster="../../../media/video/clip-li-corrosion.jpg"><source src="../../../media/video/clip-li-corrosion.mp4" type="video/mp4"></video><figcaption>CO₂ corrosion model in COMSOL</figcaption></figure></li></ul></div></section>
 </main>
 <footer class="end" id="contact">
   <div class="wrap">

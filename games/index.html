@@ -79,14 +79,16 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
-<section class="hero role-hero">
+<section class="hero hero-main role-hero">
+  <div class="hero-bg" aria-hidden="true"><img src="../hero/blue.jpg" alt="" class="on"><img src="../hero/shhh.jpg" alt="" loading="lazy"><img src="../hero/light-on-light-off.jpg" alt="" loading="lazy"><img src="../hero/harrik.jpg" alt="" loading="lazy"></div><div class="hero-shade" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="hero-name">Souhil Sid</p>
-      <h1 class="hero-claim">Senior Game &amp; 3D Developer</h1>
-      <p class="hero-lede">I have shipped games since 2020, and they have won in Estonia, the United States and Qatar.</p>
-      <p class="actions"><a class="button" href="../cv/Souhil-Sid-CV-Games-and-3D.pdf" download><svg aria-hidden="true" focusable="false"
+      <p class="hero-name line"><span>Souhil Sid</span></p>
+      <h1 class="hero-claim"><span class="line"><span>Senior Game &amp; 3D Developer</span></span></h1>
+      <p class="hero-lede line"><span>I have shipped games since 2020, and they have won in Estonia, the United States and Qatar.</span></p>
+      <p class="actions line"><span><a class="button" href="../cv/Souhil-Sid-CV-Games-and-3D.pdf" download><svg aria-hidden="true" focusable="false"
   class="lucide lucide-download"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -115,12 +117,12 @@
 >
   <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
   <rect x="2" y="4" width="20" height="16" rx="2" />
-</svg><span>Email me</span></a></p>
+</svg><span>Email me</span></a></span></p>
     </div>
-    <figure class="hero-photo"><img src="../media/souhil-talk-40.jpg" alt="Souhil Sid"></figure>
+    <figure class="hero-portrait"><span class="ring" aria-hidden="true"></span><img src="../media/souhil-cutout.webp" alt="Portrait of Souhil Sid" width="800" height="800"></figure>
   </div>
 </section>
-<section class="metrics" aria-label="In numbers"><div class="wrap"><dl>
+<section class="metrics" aria-label="In numbers"><div class="wrap"><dl data-reveal>
   <div><dt>20+</dt><dd>games and interactive systems shipped</dd></div>
   <div><dt>3</dt><dd>countries where my games won</dd></div>
   <div><dt>6</dt><dd>phygital games delivered in about 6 weeks</dd></div>
@@ -129,12 +131,12 @@
 <section class="about" id="about" aria-labelledby="ab-title">
   <div class="wrap two">
     <h2 id="ab-title" class="section-title">About me.</h2>
-    <div class="prose"><p>Senior Game &amp; 3D Developer with more than 6 years of experience shipping games, serious games, XR experiences and real time 3D applications in Unity and C#, and in Three.js and WebGL for the web. Founder of Develop Together Corp, an indie studio of 5 that has released games since 2020, and builder of more than 20 interactive systems. These range from mobile and educational games to VR training, computer vision installations and real time 3D twins of robotic laboratories.</p><p>His games have won internationally. Light On Light Off was the global winner of the Mobile Category at the Game Development World Championship, The Blue won the grand prize of the 2024 Xylem Global Student Innovation Challenge against more than 4,400 students, and HARRIK placed 2nd at the NAMA Social Entrepreneurship Award in Qatar. Delivered 6 production ready phygital games in about 6 weeks for public installations. An engineering background in simulation, physics and AI adds believable systems, smart gameplay and reinforcement learning to his work.</p></div>
+    <div class="prose" data-reveal><p>Senior Game &amp; 3D Developer with more than 6 years of experience shipping games, serious games, XR experiences and real time 3D applications in Unity and C#, and in Three.js and WebGL for the web. Founder of Develop Together Corp, an indie studio of 5 that has released games since 2020, and builder of more than 20 interactive systems. These range from mobile and educational games to VR training, computer vision installations and real time 3D twins of robotic laboratories.</p><p>His games have won internationally. Light On Light Off was the global winner of the Mobile Category at the Game Development World Championship, The Blue won the grand prize of the 2024 Xylem Global Student Innovation Challenge against more than 4,400 students, and HARRIK placed 2nd at the NAMA Social Entrepreneurship Award in Qatar. Delivered 6 production ready phygital games in about 6 weeks for public installations. An engineering background in simulation, physics and AI adds believable systems, smart gameplay and reinforcement learning to his work.</p></div>
   </div>
 </section>
 <section class="flow" aria-labelledby="fl-title"><div class="wrap">
   <h2 id="fl-title" class="section-title">How I ship a game.</h2>
-  <ol class="flow-steps">
+  <ol class="flow-steps" data-reveal>
     <li><span class="flow-icon"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-lightbulb"
   xmlns="http://www.w3.org/2000/svg"
@@ -224,8 +226,8 @@
 <section class="selected" id="projects" aria-labelledby="pr-title">
   <div class="wrap">
     <h2 id="pr-title" class="section-title">Projects.</h2>
-    <ul class="cards">
-<li class="card"><a href="projects/shhh/"><span class="card-media"><img src="../media/shhh-key-art.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+    <ul class="cards" data-reveal>
+<li class="card" data-preview="../media/video/clip-shhh-trailer.mp4"><a href="projects/shhh/"><span class="card-media"><img src="../covers/shhh.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -239,7 +241,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">SHHH! Don’t Wake Mom!</span><span class="card-sum">A hand tracked VR comedy for Meta Quest: four siblings do chores very quietly while Mom sleeps.</span></a></li>
-<li class="card"><a href="projects/light-on-light-off/"><span class="card-media"><img src="../media/light-on-gameplay.png" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/light-on-light-off.mp4"><a href="projects/light-on-light-off/"><span class="card-media"><img src="../covers/light-on-light-off.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -253,7 +255,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Light On Light Off</span><span class="card-sum">A released puzzle-adventure game built around light, dangerous mazes, unlockable characters, missions and upgradeable skills across four distinct worlds.</span></a></li>
-<li class="card"><a href="projects/blue/"><span class="card-media"><img src="../media/blue-village.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/blue.mp4"><a href="projects/blue/"><span class="card-media"><img src="../covers/blue.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -267,7 +269,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">The Blue: Village Chronicles</span><span class="card-sum">A 3D educational adventure where players help a village overcome a water crisis through exploration, NPC quests, infrastructure puzzles, mini-games and water-treatment learning.</span></a></li>
-<li class="card"><a href="projects/harrik/"><span class="card-media"><img src="../media/harrik-game.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/clip-harrik-main.mp4"><a href="projects/harrik/"><span class="card-media"><img src="../covers/harrik.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -281,7 +283,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">HARRIK</span><span class="card-sum">A movement game that gets children active while they play, 2nd place at the NAMA Social Entrepreneurship Award 2026.</span></a></li>
-<li class="card"><a href="projects/phygital-games/"><span class="card-media"><img src="../media/phygital-goalkeeper.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/clip-phygital-goalkeeper.mp4"><a href="projects/phygital-games/"><span class="card-media"><img src="../covers/phygital-games.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -295,7 +297,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">6 phygital games for Qatar</span><span class="card-sum">6 camera driven games for public installations, delivered in about 6 weeks.</span></a></li>
-<li class="card"><a href="projects/last-warrior/"><span class="card-media"><img src="../media/last-warrior.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/last-warrior.mp4"><a href="projects/last-warrior/"><span class="card-media"><img src="../covers/last-warrior.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -309,7 +311,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">The Last Warrior: Spirit of Fire</span><span class="card-sum">A released fantasy action RPG with exploration, enemies, boss battles, level items and abilities unlocked through progression.</span></a></li>
-<li class="card"><a href="projects/bouhel/"><span class="card-media"><img src="../media/bouhel.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/bouhel.mp4"><a href="projects/bouhel/"><span class="card-media"><img src="../covers/bouhel.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -323,7 +325,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Bouhel Chronicles</span><span class="card-sum">A phygital VR sustainability experience where a smart physical recycling bin can identify a player and turn a real recycling action into virtual rewards and progression.</span></a></li>
-<li class="card"><a href="projects/diegress/"><span class="card-media"><img src="../media/diegress.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/diegress.mp4"><a href="projects/diegress/"><span class="card-media"><img src="../covers/diegress.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -337,7 +339,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Diegress: Die to Progress</span><span class="card-sum">A pixel-art platformer where each collision creates a strategic choice: place a platform at the last death point and use failure itself to construct the route forward.</span></a></li>
-<li class="card"><a href="projects/switch-it/"><span class="card-media"><img src="../media/switch-it.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/switch-it.mp4"><a href="projects/switch-it/"><span class="card-media"><img src="../covers/switch-it.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -351,7 +353,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">SWITCH IT</span><span class="card-sum">A quick, color-driven arcade platformer focused on timing, reaction and matching the player state to the world around them.</span></a></li>
-<li class="card"><a href="projects/color-sort/"><span class="card-media"><img src="../media/color-sort.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/color-sort.mp4"><a href="projects/color-sort/"><span class="card-media"><img src="../covers/color-sort.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -365,7 +367,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Color Sort Puzzle</span><span class="card-sum">A casual liquid-sorting puzzle built around simple tap interactions, stack logic, animated pours and thousands of progressively challenging levels.</span></a></li>
-<li class="card"><a href="projects/casbah/"><span class="card-media"><img src="../media/casbah.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/casbah.mp4"><a href="projects/casbah/"><span class="card-media"><img src="../covers/casbah.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -379,7 +381,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Virtual Casbah of Algiers</span><span class="card-sum">An immersive cultural journey through narrow Casbah alleys, traditional interiors, central courtyards and rooftop views over Algiers.</span></a></li>
-<li class="card"><a href="projects/macirvie/"><span class="card-media"><img src="../media/macirvie.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/macirvie.mp4"><a href="projects/macirvie/"><span class="card-media"><img src="../covers/macirvie.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -393,7 +395,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Macir Vie Virtual Experience</span><span class="card-sum">A branded virtual venue combining insurance-product showcases, holographic-style displays, corporate storytelling, lounges, avatars and a large virtual party environment.</span></a></li>
-<li class="card"><a href="projects/robotics-center/"><span class="card-media"><img src="../media/robotics-center.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/robotics-center.mp4"><a href="projects/robotics-center/"><span class="card-media"><img src="../covers/robotics-center.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -407,7 +409,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Robotics Center for Kids</span><span class="card-sum">A 3D robotics learning center combining guided lessons, virtual assembly, robot behavior demonstrations and a gamified driving/racing challenge.</span></a></li>
-<li class="card"><a href="projects/ar-sandbox/"><span class="card-media"><img src="../media/ar-sandbox.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/ar-sandbox.mp4"><a href="projects/ar-sandbox/"><span class="card-media"><img src="../covers/ar-sandbox.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -421,7 +423,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">AR Sandbox</span><span class="card-sum">A physical sandbox where terrain changes are sensed and augmented with elevation color, contour lines and topographic feedback in real time.</span></a></li>
-<li class="card"><a href="projects/gourmet-ar/"><span class="card-media"><img src="../media/gourmet-ar.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/gourmet-ar.mp4"><a href="projects/gourmet-ar/"><span class="card-media"><img src="../covers/gourmet-ar.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -435,7 +437,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Gourmet AR Menu</span><span class="card-sum">A browser-based restaurant menu with product details, 3D food models and AR tabletop placement so customers can inspect dishes before ordering.</span></a></li>
-<li class="card"><a href="projects/ar-chemical/"><span class="card-media"><img src="../media/ar-chemical.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/ar-chemical.mp4"><a href="projects/ar-chemical/"><span class="card-media"><img src="../covers/ar-chemical.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -449,7 +451,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">AR Chemical Reactions</span><span class="card-sum">A marker-based chemistry experience where physical element cards trigger 3D atoms and molecules, and compatible cards can be combined into compounds such as NaCl.</span></a></li>
-<li class="card"><a href="projects/petroleum-vr/"><span class="card-media"><img src="../media/petroleum-vr.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/petroleum-vr.mp4"><a href="projects/petroleum-vr/"><span class="card-media"><img src="../covers/petroleum-vr.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -463,22 +465,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Petroleum Machinery Training VR</span><span class="card-sum">An immersive petroleum-engineering platform combining a refinery environment, machinery inspection, contextual technical information, heat-exchanger calculations and a VR laboratory.</span></a></li>
-<li class="card"><a href="projects/quest-training/"><span class="card-media"><span class="tile"><svg aria-hidden="true" focusable="false"
-  class="lucide lucide-box"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
-  <path d="m3.3 7 8.7 5 8.7-5" />
-  <path d="M12 22V12" />
-</svg></span><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/quest-training.mp4"><a href="projects/quest-training/"><span class="card-media"><img src="../covers/quest-training.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -492,24 +479,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Meta Quest training experiences</span><span class="card-sum">Industrial, STEM and medical VR training built for standalone headsets.</span></a></li>
-<li class="card"><a href="projects/kinect/"><span class="card-media"><span class="tile"><svg aria-hidden="true" focusable="false"
-  class="lucide lucide-gamepad-2"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <line x1="6" x2="10" y1="11" y2="11" />
-  <line x1="8" x2="8" y1="9" y2="13" />
-  <line x1="15" x2="15.01" y1="12" y2="12" />
-  <line x1="18" x2="18.01" y1="10" y2="10" />
-  <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" />
-</svg></span><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/kinect.mp4"><a href="projects/kinect/"><span class="card-media"><img src="../covers/kinect.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -523,25 +493,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Touchless motion interaction</span><span class="card-sum">Body movement and gestures that control Unity worlds without touching anything.</span></a></li>
-<li class="card"><a href="projects/rl-warehouse/"><span class="card-media"><span class="tile"><svg aria-hidden="true" focusable="false"
-  class="lucide lucide-bot"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12 8V4H8" />
-  <rect width="16" height="12" x="4" y="8" rx="2" />
-  <path d="M2 14h2" />
-  <path d="M20 14h2" />
-  <path d="M15 13v2" />
-  <path d="M9 13v2" />
-</svg></span><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/rl-warehouse.mp4"><a href="projects/rl-warehouse/"><span class="card-media"><img src="../covers/rl-warehouse.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -559,13 +511,13 @@
   </div>
 </section>
 <section class="logos" aria-labelledby="wk-title"><div class="wrap">
-  <h2 id="wk-title" class="section-title">Where I have worked and studied.</h2>
-  <ul class="logo-wall"><li title="AISCIA Informatics"><img src="../logos/aiscia.png" alt="AISCIA Informatics" loading="lazy"><span>AISCIA Informatics</span></li><li title="Develop Together Corp"><img src="../logos/develop-together.png" alt="Develop Together Corp" loading="lazy"><span>Develop Together Corp</span></li><li title="Descifer"><img src="../logos/descifer.png" alt="Descifer" loading="lazy"><span>Descifer</span></li><li title="World Learning"><img src="../logos/world-learning.png" alt="World Learning" loading="lazy"><span>World Learning</span></li><li title="Shedio Design Solutions"><img src="../logos/shedio.png" alt="Shedio Design Solutions" loading="lazy"><span>Shedio Design Solutions</span></li><li title="Sonatrach"><img src="../logos/sonatrach.png" alt="Sonatrach" loading="lazy"><span>Sonatrach</span></li><li title="University of Boumerdes"><img src="../logos/umbb.png" alt="University of Boumerdes" loading="lazy"><span>University of Boumerdes</span></li></ul>
-</div></section>
+  <h2 id="wk-title" class="section-title">Where I have worked and studied.</h2></div>
+  <div class="marquee"><ul class="marquee-track"><li title="AISCIA Informatics"><img src="../logos/aiscia.png" alt="AISCIA Informatics" loading="lazy"><span>AISCIA Informatics</span></li><li title="Develop Together Corp"><img src="../logos/develop-together.png" alt="Develop Together Corp" loading="lazy"><span>Develop Together Corp</span></li><li title="Descifer"><img src="../logos/descifer.png" alt="Descifer" loading="lazy"><span>Descifer</span></li><li title="World Learning"><img src="../logos/world-learning.png" alt="World Learning" loading="lazy"><span>World Learning</span></li><li title="Shedio Design Solutions"><img src="../logos/shedio.png" alt="Shedio Design Solutions" loading="lazy"><span>Shedio Design Solutions</span></li><li title="Sonatrach"><img src="../logos/sonatrach.png" alt="Sonatrach" loading="lazy"><span>Sonatrach</span></li><li title="University of Boumerdes"><img src="../logos/umbb.png" alt="University of Boumerdes" loading="lazy"><span>University of Boumerdes</span></li></ul></div>
+</section>
 <section class="experience" id="experience" aria-labelledby="ex-title">
   <div class="wrap two">
     <h2 id="ex-title" class="section-title">Experience.</h2>
-    <div><article class="entry has-logo">
+    <div data-reveal><article class="entry has-logo">
   <span class="entry-logo"><img src="../logos/aiscia.png" alt="" loading="lazy"></span>
   <h3 class="entry-role">Research &amp; Development Engineer, Real Time 3D, Digital Twins &amp; AI</h3>
   <p class="entry-meta">AISCIA Informatics, Doha, Qatar, September 2024 to Present</p>
@@ -618,7 +570,7 @@
 
 <section class="stack" aria-labelledby="st-title"><div class="wrap">
   <h2 id="st-title" class="section-title">My game development stack.</h2>
-  <div class="layers">
+  <div class="layers" data-reveal>
     <div class="layer"><div class="layer-head"><h3>Engine and code</h3><p>Gameplay, physics and UI</p></div><ul class="tools"><li class="tool"><span class="tool-mark si"><svg aria-hidden="true" focusable="false" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z"/></svg></span><span class="tool-name">Unity</span></li><li class="tool"><span class="tool-mark lu"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-code"
   xmlns="http://www.w3.org/2000/svg"
@@ -676,7 +628,7 @@
     <h2 id="sk-title" class="section-title">Skills.</h2>
     <div>
       <h3 class="sub-title">Technical skills</h3>
-      <dl class="skill-list">
+      <dl class="skill-list" data-reveal>
         <div><dt>Game Development</dt><dd>Unity, C#, gameplay programming, game mechanics, game loops, progression systems, physics, collision and triggers, UI and HUD, scoring systems, animation, mobile games, serious games, phygital games, build and release</dd></div>
         <div><dt>Game Design</dt><dd>Game design documents, level and world building, storytelling, educational mechanics, player feedback, gamification, playtesting and iteration</dd></div>
         <div><dt>Real Time 3D &amp; Web 3D</dt><dd>Three.js, WebGL, LiveKit, real time 3D scenes, camera systems, interactive 3D visualization, browser based 3D applications</dd></div>
@@ -697,7 +649,7 @@
 <section class="education" aria-labelledby="ed-title">
   <div class="wrap two">
     <h2 id="ed-title" class="section-title">Education.</h2>
-    <div><article class="entry has-logo">
+    <div data-reveal><article class="entry has-logo">
   <span class="entry-logo"><img src="../logos/umbb.png" alt="" loading="lazy"></span>
   <h3 class="entry-role">Master’s Degree in Process Engineering, Petroleum Refining</h3>
   <p class="entry-meta">Faculty of Hydrocarbons and Chemistry, University of Boumerdes, Algeria, 2022 to 2024, GPA 13.94/20</p>
@@ -716,7 +668,7 @@
 <section class="certs" aria-labelledby="ce-title">
   <div class="wrap two">
     <h2 id="ce-title" class="section-title">Certifications.</h2>
-    <ul class="cert-list">
+    <ul class="cert-list" data-reveal>
       <li><span class="cert-name">AI for Business Professionals</span><span class="cert-org">HP, 2026</span></li>
       <li><span class="cert-name">Critical Thinking in the AI Era</span><span class="cert-org">HP, 2026</span></li>
       <li><span class="cert-name">Agile Project Management</span><span class="cert-org">HP, 2026</span></li>
@@ -734,7 +686,7 @@
 <section class="volunteering" aria-labelledby="vo-title">
   <div class="wrap two">
     <h2 id="vo-title" class="section-title">Volunteering.</h2>
-    <div><article class="entry has-logo">
+    <div data-reveal><article class="entry has-logo">
   <span class="entry-logo"><img src="../logos/world-learning.png" alt="" loading="lazy"></span>
   <h3 class="entry-role">STEAM Mentor, World Learning Algeria</h3>
   <p class="entry-meta">June 2021 to Present</p>
@@ -767,7 +719,7 @@
 <section class="awards" aria-labelledby="aw-title">
   <div class="wrap two">
     <h2 id="aw-title" class="section-title">Recognition.</h2>
-    <ul class="award-list single">
+    <ul class="award-list single" data-reveal>
       <li><p class="award-what">2nd Place, Best Project Idea, NAMA Social Entrepreneurship Award, Qatar, 2026</p><p>Awarded for HARRIK, a computer vision game that turns children’s body movement into real time gameplay.</p></li>
       <li><p class="award-what">Accepted Poster, AI4X Accelerate Conference 2026, Singapore</p><p>Scalable Low Cost Laboratory Automation: A Digital Twin Integrated Robotic Platform for Autonomous Liquid Handling.</p></li>
       <li class="has-logo"><span class="award-logo"><img src="../logos/xylem.png" alt="" loading="lazy"></span><p class="award-what">Grand Prize Winner, University Division, Xylem Global Student Innovation Challenge, United States, 2024</p><p>Won with “The Blue: Immersive Water Conservation Learning Experience”, a serious game and immersive learning experience on water conservation, against more than 4,400 students from 150 countries.</p></li>
@@ -779,7 +731,7 @@
 </section>
 <section class="other-roles" aria-labelledby="or-title"><div class="wrap">
   <h2 id="or-title" class="section-title">Related roles I also do.</h2>
-  <ul class="role-chips"><li><a href="../digital-twins/">Senior Digital Twins Engineer</a></li></ul>
+  <ul class="role-chips" data-reveal><li><a href="../digital-twins/">Senior Digital Twins Engineer</a></li></ul>
 </div></section></main>
 <footer class="end" id="contact">
   <div class="wrap">

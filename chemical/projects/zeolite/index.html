@@ -79,6 +79,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -101,11 +102,11 @@
     <p class="hero-lede">Materials-informatics workflow that predicts zeolite framework topology from precursor-gel chemistry, hydrothermal synthesis conditions and OSDA molecular information before laboratory experimentation.</p>
   </div>
 </section>
-<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../media/zeolite-hero.webp"><source src="../../../media/video/zeolite.mp4" type="video/mp4"></video><figcaption>Project overview film</figcaption></figure>
+<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../covers/zeolite.jpg"><source src="../../../media/video/zeolite.mp4" type="video/mp4"></video><figcaption>Project overview film</figcaption></figure>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>The project addresses the synthesis bottleneck in zeolite discovery: many framework structures may be theoretically feasible, but predicting which hydrothermal recipe will actually crystallize a desired topology is difficult. The workflow learns from historical synthesis records and uses gel composition, hydrothermal conditions and organic structure-directing-agent information to estimate the most likely zeolite framework class.</p>
       <p>I structured the work as a materials-informatics and multiclass machine-learning pipeline. Records were screened for useful synthesis information; OSDAs were represented using SMILES-derived molecular information; composition, hydrothermal and molecular features were integrated; informative variables were retained; missing values were handled through iterative imputation; and failed synthesis records were kept as a dedicated class. DNN, Random Forest and XGBoost models were then compared using macro and weighted classification metrics.</p>
       <p>XGBoost achieved the strongest overall classification performance with 0.76 accuracy and 0.76 weighted F1. Random Forest achieved the highest macro recall at 0.63, showing a useful trade-off between overall performance and class-balanced recovery. The project demonstrates how heterogeneous synthesis records can be transformed into a screening tool for prioritizing candidate hydrothermal recipes.</p>

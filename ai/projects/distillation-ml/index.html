@@ -79,6 +79,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -101,11 +102,11 @@
     <p class="hero-lede">Interactive Python/Streamlit engineering application that deploys an ONNX linear-regression model to predict vapour pressure from 17 distillation operating variables.</p>
   </div>
 </section>
-<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../media/distillation-poster.jpg"><source src="../../../media/distillation-ml.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
+<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../covers/distillation-ml.jpg"><source src="../../../media/distillation-ml.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>The project converts historical distillation-column operating data into a lightweight predictive application. The goal is not to replace rigorous thermodynamic VLE calculations; instead, it demonstrates how a statistical relationship embedded in plant-like operating variables can be packaged into a fast engineering estimator with visual context.</p>
       <p>I analysed a 253-row dataset containing 17 process variables and one VapourPressure target, developed a linear regression model, exported it to ONNX and integrated it into a Streamlit application. The interface allows users to modify operating variables, view the predicted vapour pressure, inspect a 2D column schematic and compare the current temperature profile with a reference profile.</p>
       <p>When evaluated over the available dataset, the exported model reports approximately R² = 0.95, MAE = 1.05 and RMSE = 1.53. The ONNX deployment removes the need to retrain the model when the app launches, and the interface demonstrates real-time prediction changes as the user modifies operating conditions.</p>

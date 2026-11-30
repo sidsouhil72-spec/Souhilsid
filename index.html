@@ -77,14 +77,16 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
-<section class="hero">
+<section class="hero hero-main">
+  <div class="hero-bg" aria-hidden="true"><img src="hero/refinery.jpg" alt="" class="on"><img src="hero/rainbot.jpg" alt="" loading="lazy"><img src="hero/lab-twins.jpg" alt="" loading="lazy"><img src="hero/shhh.jpg" alt="" loading="lazy"><img src="hero/harrik.jpg" alt="" loading="lazy"></div><div class="hero-shade" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="hero-name">Souhil Sid</p>
-      <h1 class="hero-claim">Engineer by training.<br>Founder by choice.</h1>
-      <p class="hero-lede">I founded Develop Together Corp in 2020 and helped build AISCIA Informatics from its first day. I turn research in AI, digital twins and process engineering into products people use.</p>
-      <p class="actions"><a class="button" href="#roles">Choose a role</a><a class="button ghost" href="mailto:sidsouhil72@gmail.com"><svg aria-hidden="true" focusable="false"
+      <p class="hero-name line"><span>Souhil Sid</span></p>
+      <h1 class="hero-claim"><span class="line"><span>Engineer by training.</span></span><span class="line"><span>Founder by choice.</span></span></h1>
+      <p class="hero-lede line"><span>I founded Develop Together Corp in 2020 and helped build AISCIA Informatics from its first day. I turn research in AI, digital twins and process engineering into products people use.</span></p>
+      <p class="actions line"><span><a class="button" href="#roles">Choose a role</a><a class="button ghost" href="mailto:sidsouhil72@gmail.com"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-mail"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -98,12 +100,12 @@
 >
   <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
   <rect x="2" y="4" width="20" height="16" rx="2" />
-</svg><span>Email me</span></a></p>
+</svg><span>Email me</span></a></span></p>
     </div>
-    <figure class="hero-photo"><img src="media/souhil-sid.jpg" alt="Souhil Sid presenting a VR headset at an exhibition"></figure>
+    <figure class="hero-portrait"><span class="ring" aria-hidden="true"></span><img src="media/souhil-cutout.webp" alt="Portrait of Souhil Sid" width="800" height="800"></figure>
   </div>
 </section>
-<section class="metrics" aria-label="In numbers"><div class="wrap"><dl>
+<section class="metrics" aria-label="In numbers"><div class="wrap"><dl data-reveal>
   <div><dt>6</dt><dd>years building</dd></div>
   <div><dt>2</dt><dd>ventures built from zero</dd></div>
   <div><dt>20+</dt><dd>products and systems shipped</dd></div>
@@ -113,7 +115,7 @@
   <div class="wrap">
     <h2 id="roles-title" class="section-title">Choose the role you are hiring for.</h2>
     <p class="section-lede">Each role opens a full portfolio with its own experience, projects, skills and CV.</p>
-    <ul class="role-list">
+    <ul class="role-list" data-reveal>
       <li><a href="rnd/"><span class="role-name">Lead Research &amp; Development Engineer</span><span class="role-line">I lead research that ends in working systems: inverse design software, self driving laboratories and the digital twins that run them.</span></a></li>
       <li><a href="ai/"><span class="role-name">Applied AI Scientist / Engineer</span><span class="role-line">I build AI that decides which experiment or simulation to run next, so research reaches its target in fewer and cheaper steps.</span></a></li>
       <li><a href="digital-twins/"><span class="role-name">Senior Digital Twins Engineer</span><span class="role-line">I turn sensor data into a live 3D state, so people can monitor, test and train on equipment they cannot easily reach.</span></a></li>
@@ -152,8 +154,8 @@
 <section class="selected" aria-labelledby="sel-title">
   <div class="wrap">
     <h2 id="sel-title" class="section-title">Selected projects.</h2>
-    <ul class="cards">
-<li class="card"><a href="projects/rainbot/"><span class="card-media"><img src="media/rainbot-robot.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+    <ul class="cards" data-reveal>
+<li class="card" data-preview="media/video/clip-rainbot-robot.mp4"><a href="projects/rainbot/"><span class="card-media"><img src="covers/rainbot.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -167,7 +169,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">RAINBOT</span><span class="card-sum">A liquid handling robot with a synchronized digital twin, built for under US$1,300: about 10 times less than commercial systems.</span></a></li>
-<li class="card"><a href="projects/shhh/"><span class="card-media"><img src="media/shhh-key-art.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/clip-shhh-trailer.mp4"><a href="projects/shhh/"><span class="card-media"><img src="covers/shhh.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -181,7 +183,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">SHHH! Don’t Wake Mom!</span><span class="card-sum">A hand tracked VR comedy for Meta Quest: four siblings do chores very quietly while Mom sleeps.</span></a></li>
-<li class="card"><a href="projects/light-on-light-off/"><span class="card-media"><img src="media/light-on-gameplay.png" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/light-on-light-off.mp4"><a href="projects/light-on-light-off/"><span class="card-media"><img src="covers/light-on-light-off.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -195,7 +197,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Light On Light Off</span><span class="card-sum">A released puzzle-adventure game built around light, dangerous mazes, unlockable characters, missions and upgradeable skills across four distinct worlds.</span></a></li>
-<li class="card"><a href="projects/llm-optimizer/"><span class="card-media"><img src="media/llm-optimizer-pareto.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/llm-optimizer.mp4"><a href="projects/llm-optimizer/"><span class="card-media"><img src="covers/llm-optimizer.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -209,7 +211,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">LLM as an Optimizer</span><span class="card-sum">An optimization algorithm I invented that uses a large language model as the search engine. It reached inverse design targets in 5 to 6 trials, where Bayesian optimization needed 10 to 20.</span></a></li>
-<li class="card"><a href="projects/refinery/"><span class="card-media"><img src="media/refinery-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/integrated-refinery.mp4"><a href="projects/refinery/"><span class="card-media"><img src="covers/refinery.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -223,7 +225,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Integrated Petroleum Refinery Modelling</span><span class="card-sum">Industrial-scale Aspen HYSYS V11 refinery model connecting crude characterization, atmospheric and vacuum separation, conversion units, naphtha upgrading, gasoline-component production and internal hydrogen generation.</span></a></li>
-<li class="card"><a href="projects/harrik/"><span class="card-media"><img src="media/harrik-game.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/clip-harrik-main.mp4"><a href="projects/harrik/"><span class="card-media"><img src="covers/harrik.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -237,7 +239,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">HARRIK</span><span class="card-sum">A movement game that gets children active while they play, 2nd place at the NAMA Social Entrepreneurship Award 2026.</span></a></li>
-<li class="card"><a href="projects/lab-twins/"><span class="card-media"><img src="media/lab-twin.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/clip-labtwin-web.mp4"><a href="projects/lab-twins/"><span class="card-media"><img src="covers/lab-twins.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -251,7 +253,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Digital twins of 2 robotic laboratories</span><span class="card-sum">Browser based 3D twins that stay in sync with the robots in both directions and allow remote supervision from anywhere.</span></a></li>
-<li class="card"><a href="projects/blue/"><span class="card-media"><img src="media/blue-village.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/blue.mp4"><a href="projects/blue/"><span class="card-media"><img src="covers/blue.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -265,7 +267,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">The Blue: Village Chronicles</span><span class="card-sum">A 3D educational adventure where players help a village overcome a water crisis through exploration, NPC quests, infrastructure puzzles, mini-games and water-treatment learning.</span></a></li>
-<li class="card"><a href="projects/ceid/"><span class="card-media"><img src="media/ceid-progress.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/ceid.mp4"><a href="projects/ceid/"><span class="card-media"><img src="covers/ceid.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -279,7 +281,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">CEID inverse design engine</span><span class="card-sum">The Cooperative Explorer for Inverse Design: Bayesian optimization connected to 8 scientific simulators, which I built as sole architect and developer.</span></a></li>
-<li class="card"><a href="projects/solarinc/"><span class="card-media"><img src="media/solarinc-hero.png" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/solarinc-demo.mp4"><a href="projects/solarinc/"><span class="card-media"><img src="covers/solarinc.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -293,7 +295,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Solarinc: AI-Powered Solar Digital Twin</span><span class="card-sum">Intelligent solar-energy monitoring and optimization platform combining AI, digital twins, IoT telemetry, computer vision and predictive analytics for photovoltaic assets.</span></a></li>
-<li class="card"><a href="projects/co2-battery/"><span class="card-media"><img src="media/co2-battery-plant.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/co2-battery.mp4"><a href="projects/co2-battery/"><span class="card-media"><img src="covers/co2-battery.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -307,7 +309,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">CO₂ Battery &amp; Packed-Bed Thermal Energy Storage</span><span class="card-sum">Integrated 10 MW / 60 MWh long-duration energy-storage project combining Aspen Plus thermodynamics, COMSOL packed-bed TES, PIPESIM/OLGA flow assurance and AutoCAD Plant 3D process design.</span></a></li>
-<li class="card"><a href="projects/petroleum-vr/"><span class="card-media"><img src="media/petroleum-vr.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/petroleum-vr.mp4"><a href="projects/petroleum-vr/"><span class="card-media"><img src="covers/petroleum-vr.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -321,7 +323,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Petroleum Machinery Training VR</span><span class="card-sum">An immersive petroleum-engineering platform combining a refinery environment, machinery inspection, contextual technical information, heat-exchanger calculations and a VR laboratory.</span></a></li>
-<li class="card"><a href="projects/waterai/"><span class="card-media"><img src="media/waterai-lca.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="media/video/clip-waterai-pfas.mp4"><a href="projects/waterai/"><span class="card-media"><img src="covers/waterai.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -341,7 +343,7 @@
 </section>
 <section class="photos" aria-labelledby="ph-title"><div class="wrap">
   <h2 id="ph-title" class="section-title">On stage and on the road.</h2>
-  <ul class="photo-band">
+  <ul class="photo-band" data-reveal>
     <li class="wide"><img src="media/souhil-session.jpg" alt="Souhil Sid leading a hands on Unity and VR session" loading="lazy"></li>
     <li><img src="media/souhil-leap.jpg" alt="Souhil Sid at LEAP East 2026 in Hong Kong" loading="lazy"></li>
     <li><img src="media/p-exhibition.jpg" alt="Souhil Sid at an energy exhibition" loading="lazy"></li>
@@ -350,17 +352,17 @@
   </ul>
 </div></section>
 <section class="logos" aria-labelledby="wk-title"><div class="wrap">
-  <h2 id="wk-title" class="section-title">Where I have worked and studied.</h2>
-  <ul class="logo-wall"><li title="AISCIA Informatics"><img src="logos/aiscia.png" alt="AISCIA Informatics" loading="lazy"><span>AISCIA Informatics</span></li><li title="Develop Together Corp"><img src="logos/develop-together.png" alt="Develop Together Corp" loading="lazy"><span>Develop Together Corp</span></li><li title="Descifer"><img src="logos/descifer.png" alt="Descifer" loading="lazy"><span>Descifer</span></li><li title="World Learning"><img src="logos/world-learning.png" alt="World Learning" loading="lazy"><span>World Learning</span></li><li title="Shedio Design Solutions"><img src="logos/shedio.png" alt="Shedio Design Solutions" loading="lazy"><span>Shedio Design Solutions</span></li><li title="Sonatrach"><img src="logos/sonatrach.png" alt="Sonatrach" loading="lazy"><span>Sonatrach</span></li><li title="University of Boumerdes"><img src="logos/umbb.png" alt="University of Boumerdes" loading="lazy"><span>University of Boumerdes</span></li></ul>
-</div></section>
+  <h2 id="wk-title" class="section-title">Where I have worked and studied.</h2></div>
+  <div class="marquee"><ul class="marquee-track"><li title="AISCIA Informatics"><img src="logos/aiscia.png" alt="AISCIA Informatics" loading="lazy"><span>AISCIA Informatics</span></li><li title="Develop Together Corp"><img src="logos/develop-together.png" alt="Develop Together Corp" loading="lazy"><span>Develop Together Corp</span></li><li title="Descifer"><img src="logos/descifer.png" alt="Descifer" loading="lazy"><span>Descifer</span></li><li title="World Learning"><img src="logos/world-learning.png" alt="World Learning" loading="lazy"><span>World Learning</span></li><li title="Shedio Design Solutions"><img src="logos/shedio.png" alt="Shedio Design Solutions" loading="lazy"><span>Shedio Design Solutions</span></li><li title="Sonatrach"><img src="logos/sonatrach.png" alt="Sonatrach" loading="lazy"><span>Sonatrach</span></li><li title="University of Boumerdes"><img src="logos/umbb.png" alt="University of Boumerdes" loading="lazy"><span>University of Boumerdes</span></li></ul></div>
+</section>
 <section class="logos" aria-labelledby="pa-title"><div class="wrap">
-  <h2 id="pa-title" class="section-title">Partners and clients I have delivered for.</h2>
-  <ul class="logo-wall"><li title="Hamad Bin Khalifa University"><img src="logos/hbku.png" alt="Hamad Bin Khalifa University" loading="lazy"><span>Hamad Bin Khalifa University</span></li><li title="SCM"><img src="logos/scm.png" alt="SCM" loading="lazy"><span>SCM</span></li><li title="Texas A&amp;M University at Qatar"><img src="logos/tamuq.png" alt="Texas A&amp;M University at Qatar" loading="lazy"><span>Texas A&amp;M University at Qatar</span></li><li title="Acceleration Consortium"><img src="logos/acceleration.png" alt="Acceleration Consortium" loading="lazy"><span>Acceleration Consortium</span></li><li title="KAUST"><img src="logos/kaust.png" alt="KAUST" loading="lazy"><span>KAUST</span></li><li title="Shell"><img src="logos/shell.png" alt="Shell" loading="lazy"><span>Shell</span></li><li title="GenSmart"><img src="logos/gensmart.png" alt="GenSmart" loading="lazy"><span>GenSmart</span></li><li title="Qatar Science and Technology Park"><img src="logos/qstp.png" alt="Qatar Science and Technology Park" loading="lazy"><span>Qatar Science and Technology Park</span></li></ul>
-</div></section>
+  <h2 id="pa-title" class="section-title">Partners and clients I have delivered for.</h2></div>
+  <div class="marquee"><ul class="marquee-track"><li title="Hamad Bin Khalifa University"><img src="logos/hbku.png" alt="Hamad Bin Khalifa University" loading="lazy"><span>Hamad Bin Khalifa University</span></li><li title="SCM"><img src="logos/scm.png" alt="SCM" loading="lazy"><span>SCM</span></li><li title="Texas A&amp;M University at Qatar"><img src="logos/tamuq.png" alt="Texas A&amp;M University at Qatar" loading="lazy"><span>Texas A&amp;M University at Qatar</span></li><li title="Acceleration Consortium"><img src="logos/acceleration.png" alt="Acceleration Consortium" loading="lazy"><span>Acceleration Consortium</span></li><li title="KAUST"><img src="logos/kaust.png" alt="KAUST" loading="lazy"><span>KAUST</span></li><li title="Shell"><img src="logos/shell.png" alt="Shell" loading="lazy"><span>Shell</span></li><li title="GenSmart"><img src="logos/gensmart.png" alt="GenSmart" loading="lazy"><span>GenSmart</span></li><li title="Qatar Science and Technology Park"><img src="logos/qstp.png" alt="Qatar Science and Technology Park" loading="lazy"><span>Qatar Science and Technology Park</span></li></ul></div>
+</section>
 <section class="awards" aria-labelledby="aw-title">
   <div class="wrap">
     <h2 id="aw-title" class="section-title">Recognition.</h2>
-    <ul class="award-list">
+    <ul class="award-list" data-reveal>
       <li><p class="award-what">2nd Place, Best Project Idea</p><p class="award-where">NAMA Social Entrepreneurship Award, Qatar, 2026</p><p>For HARRIK, a computer vision movement game for children.</p></li>
       <li><p class="award-what">Accepted poster</p><p class="award-where">AI4X Accelerate Conference, Singapore, 2026</p><p>For RAINBOT, a low cost robot with a synchronized digital twin.</p></li>
       <li><p class="award-what">Grand Prize, University Division</p><p class="award-where">Xylem Global Student Innovation Challenge, United States, 2024</p><p>For The Blue, chosen among more than 4,400 students from 150 countries.</p></li>

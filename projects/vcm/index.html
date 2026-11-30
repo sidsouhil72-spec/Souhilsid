@@ -77,6 +77,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -85,11 +86,11 @@
     <p class="hero-lede">Aspen HYSYS V11 process model integrating direct chlorination, oxychlorination, EDC purification, thermal cracking, VCM recovery and internal HCl/EDC recycle loops.</p>
   </div>
 </section>
-<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../media/vcm-poster.jpg"><source src="../../media/vcm.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
+<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../covers/vcm.jpg"><source src="../../media/vcm.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>This project reproduces the main industrial route to vinyl chloride monomer in one integrated Aspen HYSYS V11 flowsheet. The simulation begins with ethylene, chlorine, hydrogen chloride, oxygen-containing gas and water; generates 1,2-dichloroethane (EDC) by direct chlorination and oxychlorination; purifies EDC; thermally cracks it to VCM and HCl; and then recovers valuable HCl and EDC for internal recycle.</p>
       <p>I built feed preparation, mixing, compression and heat-exchange steps; direct-chlorination and oxychlorination reaction sections; EDC purification and liquid handling; thermal EDC cracking; quench/flash operations; downstream VCM separation; distillation; and recycle loops for HCl and recoverable EDC. The model represents the plant as a complete chemical-process flowsheet rather than an isolated reactor.</p>
       <p>The converged simulation produces approximately 45,170 kg/h, or about 45.2 t/h, of VCM in the documented operating case. The integrated flowsheet demonstrates the circular material relationship between EDC production, EDC cracking, HCl recovery and EDC recycle, improving raw-material utilization and providing a basis for energy, utility and process-optimization studies.</p>

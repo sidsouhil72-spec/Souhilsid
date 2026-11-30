@@ -79,6 +79,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -101,11 +102,11 @@
     <p class="hero-lede">COMSOL reactor-model workflow for dry reforming and carbon formation, structured as a physics-based evaluator for catalyst and operating-condition screening.</p>
   </div>
 </section>
-<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../media/methane-co2-reactor.png"><source src="../../../media/video/methane-co2-carbon.mp4" type="video/mp4"></video><figcaption>Project overview film</figcaption></figure>
+<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../covers/methane-co2-carbon.jpg"><source src="../../../media/video/methane-co2-carbon.mp4" type="video/mp4"></video><figcaption>Project overview film</figcaption></figure>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>This project investigates catalytic conversion of methane and carbon dioxide toward syngas while also considering solid-carbon formation with graphene/carbon-oriented output. The purpose is to move beyond a simple equilibrium calculation by using a COMSOL reactor model that couples reaction behaviour with transport and thermal effects and can be reused as an evaluator for comparing catalyst and operating-condition choices.</p>
       <p>I developed a COMSOL reactor model for dry reforming and carbon formation and structured the simulation so catalyst compositions and operating conditions can be changed systematically. The model couples transport, reaction kinetics and thermal behaviour, then returns engineering outputs that can be compared across cases. This creates the foundation for simulator-driven catalyst screening rather than relying only on trial-and-error experiments.</p>
       <p>The workflow supports comparative evaluation of conditions that favour syngas production while monitoring solid-carbon/graphene-oriented output. Its main portfolio value is the evaluator architecture: a physics-based COMSOL model can be linked later to DOE, active-learning or optimization methods so expensive simulation calls are concentrated in the most informative regions of the design space.</p>

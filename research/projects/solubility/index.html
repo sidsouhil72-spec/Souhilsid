@@ -79,6 +79,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -101,11 +102,11 @@
     <p class="hero-lede">Cheminformatics and uncertainty-aware regression using solute/solvent molecular descriptors and temperature to reduce exhaustive experimental solubility screening.</p>
   </div>
 </section>
-<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../media/solubility-hero.webp"><source src="../../../media/video/solubility.mp4" type="video/mp4"></video><figcaption>Project overview film</figcaption></figure>
+<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../covers/solubility.jpg"><source src="../../../media/video/solubility.mp4" type="video/mp4"></video><figcaption>Project overview film</figcaption></figure>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>This project builds a machine-learning framework for predicting organic-compound solubility across different solvents and temperatures. Instead of relying only on repeated laboratory measurements or thermodynamic models requiring unavailable fusion properties, the workflow converts solute and solvent molecular structures into numerical descriptors and learns the relationship between molecular characteristics, temperature and experimental solubility.</p>
       <p>I used BigSolDB experimental records, converted solute and solvent SMILES into RDKit physicochemical descriptors, added temperature as an input, cleaned invalid molecular records and benchmarked MLP, Random Forest, XGBoost and Gaussian Process Regression. Model selection considered both predictive accuracy and generalization. A bootstrap-ensemble procedure estimated epistemic uncertainty, and an external holdout dataset was used as an additional validation stage.</p>
       <p>The selected MLP produced test R² = 0.9122 with RMSE = 0.0303 and showed a small train–test performance gap. Reported uncertainty remained stable between train and test (about 0.0114 to 0.0117), while the external validation produced MAE = 0.00458. The result is a computational screening workflow for solvent-selection and separation-related studies.</p>

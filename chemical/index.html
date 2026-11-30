@@ -79,14 +79,16 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
-<section class="hero role-hero">
+<section class="hero hero-main role-hero">
+  <div class="hero-bg" aria-hidden="true"><img src="../hero/refinery.jpg" alt="" class="on"><img src="../hero/exchanger-cfd.jpg" alt="" loading="lazy"><img src="../hero/vcm.jpg" alt="" loading="lazy"><img src="../hero/process-simulator.jpg" alt="" loading="lazy"></div><div class="hero-shade" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="hero-name">Souhil Sid</p>
-      <h1 class="hero-claim">Chemical Engineer</h1>
-      <p class="hero-lede">I model refineries, reactors and energy systems, then let optimization find the best operating point.</p>
-      <p class="actions"><a class="button" href="../cv/Souhil-Sid-CV-Chemical-Engineer.pdf" download><svg aria-hidden="true" focusable="false"
+      <p class="hero-name line"><span>Souhil Sid</span></p>
+      <h1 class="hero-claim"><span class="line"><span>Chemical Engineer</span></span></h1>
+      <p class="hero-lede line"><span>I model refineries, reactors and energy systems, then let optimization find the best operating point.</span></p>
+      <p class="actions line"><span><a class="button" href="../cv/Souhil-Sid-CV-Chemical-Engineer.pdf" download><svg aria-hidden="true" focusable="false"
   class="lucide lucide-download"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -115,12 +117,12 @@
 >
   <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
   <rect x="2" y="4" width="20" height="16" rx="2" />
-</svg><span>Email me</span></a></p>
+</svg><span>Email me</span></a></span></p>
     </div>
-    <figure class="hero-photo"><img src="../media/p-exhibition.jpg" alt="Souhil Sid"></figure>
+    <figure class="hero-portrait"><span class="ring" aria-hidden="true"></span><img src="../media/souhil-cutout.webp" alt="Portrait of Souhil Sid" width="800" height="800"></figure>
   </div>
 </section>
-<section class="metrics" aria-label="In numbers"><div class="wrap"><dl>
+<section class="metrics" aria-label="In numbers"><div class="wrap"><dl data-reveal>
   <div><dt>6</dt><dd>Sonatrach sites trained at</dd></div>
   <div><dt>8</dt><dd>simulators connected to optimization</dd></div>
   <div><dt>5 to 6</dt><dd>trials to target, where others need 10 to 20</dd></div>
@@ -129,12 +131,12 @@
 <section class="about" id="about" aria-labelledby="ab-title">
   <div class="wrap two">
     <h2 id="ab-title" class="section-title">About me.</h2>
-    <div class="prose"><p>Chemical engineer with a Master’s degree in Process Engineering in petroleum refining and more than 6 years of combined experience across process engineering, process simulation and engineering software. Trained at 6 Sonatrach sites covering refining, gas treatment, petrochemicals, upstream production and research laboratories. Models refining, reaction, energy storage and water treatment processes in Aspen HYSYS, Aspen Plus and COMSOL, and connects them to machine learning and optimization.</p><p>As the founding R&amp;D engineer at AISCIA Informatics in Doha, built CEID, a framework that couples Bayesian optimization with 8 scientific tools including Aspen HYSYS, Aspen Plus, FactSage, COSMO-RS and openLCA. It optimizes processes, catalysts and materials with far fewer simulations and experiments. Also invented LLM as an Optimizer, which reaches inverse design targets in 5 to 6 trials where Bayesian optimization needs 10 to 20. Delivered chemical and materials projects with Hamad Bin Khalifa University, KAUST, Shell, Texas A&amp;M University, SCM and GenSmart, and won the grand prize of the 2024 Xylem Global Student Innovation Challenge for a water conservation solution.</p></div>
+    <div class="prose" data-reveal><p>Chemical engineer with a Master’s degree in Process Engineering in petroleum refining and more than 6 years of combined experience across process engineering, process simulation and engineering software. Trained at 6 Sonatrach sites covering refining, gas treatment, petrochemicals, upstream production and research laboratories. Models refining, reaction, energy storage and water treatment processes in Aspen HYSYS, Aspen Plus and COMSOL, and connects them to machine learning and optimization.</p><p>As the founding R&amp;D engineer at AISCIA Informatics in Doha, built CEID, a framework that couples Bayesian optimization with 8 scientific tools including Aspen HYSYS, Aspen Plus, FactSage, COSMO-RS and openLCA. It optimizes processes, catalysts and materials with far fewer simulations and experiments. Also invented LLM as an Optimizer, which reaches inverse design targets in 5 to 6 trials where Bayesian optimization needs 10 to 20. Delivered chemical and materials projects with Hamad Bin Khalifa University, KAUST, Shell, Texas A&amp;M University, SCM and GenSmart, and won the grand prize of the 2024 Xylem Global Student Innovation Challenge for a water conservation solution.</p></div>
   </div>
 </section>
 <section class="flow" aria-labelledby="fl-title"><div class="wrap">
   <h2 id="fl-title" class="section-title">How I take a process to its best operating point.</h2>
-  <ol class="flow-steps loop">
+  <ol class="flow-steps loop" data-reveal>
     <li><span class="flow-icon"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-factory"
   xmlns="http://www.w3.org/2000/svg"
@@ -244,8 +246,8 @@
 <section class="selected" id="projects" aria-labelledby="pr-title">
   <div class="wrap">
     <h2 id="pr-title" class="section-title">Projects.</h2>
-    <ul class="cards">
-<li class="card"><a href="projects/refinery/"><span class="card-media"><img src="../media/refinery-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+    <ul class="cards" data-reveal>
+<li class="card" data-preview="../media/integrated-refinery.mp4"><a href="projects/refinery/"><span class="card-media"><img src="../covers/refinery.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -259,7 +261,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Integrated Petroleum Refinery Modelling</span><span class="card-sum">Industrial-scale Aspen HYSYS V11 refinery model connecting crude characterization, atmospheric and vacuum separation, conversion units, naphtha upgrading, gasoline-component production and internal hydrogen generation.</span></a></li>
-<li class="card"><a href="projects/ceid/"><span class="card-media"><img src="../media/ceid-progress.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/ceid.mp4"><a href="projects/ceid/"><span class="card-media"><img src="../covers/ceid.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -273,7 +275,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">CEID inverse design engine</span><span class="card-sum">The Cooperative Explorer for Inverse Design: Bayesian optimization connected to 8 scientific simulators, which I built as sole architect and developer.</span></a></li>
-<li class="card"><a href="projects/co2-battery/"><span class="card-media"><img src="../media/co2-battery-plant.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/co2-battery.mp4"><a href="projects/co2-battery/"><span class="card-media"><img src="../covers/co2-battery.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -287,7 +289,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">CO₂ Battery &amp; Packed-Bed Thermal Energy Storage</span><span class="card-sum">Integrated 10 MW / 60 MWh long-duration energy-storage project combining Aspen Plus thermodynamics, COMSOL packed-bed TES, PIPESIM/OLGA flow assurance and AutoCAD Plant 3D process design.</span></a></li>
-<li class="card"><a href="projects/vcm/"><span class="card-media"><img src="../media/vcm-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/vcm.mp4"><a href="projects/vcm/"><span class="card-media"><img src="../covers/vcm.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -301,7 +303,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Integrated Vinyl Chloride Monomer Production</span><span class="card-sum">Aspen HYSYS V11 process model integrating direct chlorination, oxychlorination, EDC purification, thermal cracking, VCM recovery and internal HCl/EDC recycle loops.</span></a></li>
-<li class="card"><a href="projects/corrosion/"><span class="card-media"><img src="../media/corrosion-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/co2-corrosion.mp4"><a href="projects/corrosion/"><span class="card-media"><img src="../covers/corrosion.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -315,7 +317,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">CO₂ Corrosion of Carbon Steel</span><span class="card-sum">COMSOL electrochemical transport model coupling aqueous CO₂ chemistry, Nernst–Planck species transport, electrode kinetics and corrosion-rate prediction at the steel–electrolyte interface.</span></a></li>
-<li class="card"><a href="projects/exchanger-cfd/"><span class="card-media"><img src="../media/exchanger-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/heat-exchanger-cfd.mp4"><a href="projects/exchanger-cfd/"><span class="card-media"><img src="../covers/exchanger-cfd.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -329,7 +331,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">3D CFD Heat-Exchanger Analysis</span><span class="card-sum">Complete three-dimensional COMSOL model of a baffled shell-and-tube heat exchanger coupling turbulent flow, conjugate heat transfer and near-wall diagnostics.</span></a></li>
-<li class="card"><a href="projects/toluene-alkylation/"><span class="card-media"><img src="../media/toluene-alkylation-reaction.png" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/hda-membrane-reactor.mp4"><a href="projects/toluene-alkylation/"><span class="card-media"><img src="../covers/toluene-alkylation.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -343,7 +345,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Toluene Alkylation</span><span class="card-sum">COMSOL reaction-engineering study of a non-isothermal toluene reactor, using distributed hydrogen delivery through a membrane to compare reaction behaviour against a conventional plug-flow configuration.</span></a></li>
-<li class="card"><a href="projects/methane-co2-carbon/"><span class="card-media"><img src="../media/methane-co2-reactor.png" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/methane-co2-carbon.mp4"><a href="projects/methane-co2-carbon/"><span class="card-media"><img src="../covers/methane-co2-carbon.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -357,7 +359,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Catalytic Methane–CO₂ Conversion to Syngas &amp; Graphene/Carbon</span><span class="card-sum">COMSOL reactor-model workflow for dry reforming and carbon formation, structured as a physics-based evaluator for catalyst and operating-condition screening.</span></a></li>
-<li class="card"><a href="projects/distillation-ml/"><span class="card-media"><img src="../media/distillation-poster.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/distillation-ml.mp4"><a href="projects/distillation-ml/"><span class="card-media"><img src="../covers/distillation-ml.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -371,7 +373,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Distillation Vapour-Pressure ML Platform</span><span class="card-sum">Interactive Python/Streamlit engineering application that deploys an ONNX linear-regression model to predict vapour pressure from 17 distillation operating variables.</span></a></li>
-<li class="card"><a href="projects/zeolite/"><span class="card-media"><img src="../media/zeolite-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/zeolite.mp4"><a href="projects/zeolite/"><span class="card-media"><img src="../covers/zeolite.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -385,7 +387,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">AI-Driven Zeolite Synthesis Prediction</span><span class="card-sum">Materials-informatics workflow that predicts zeolite framework topology from precursor-gel chemistry, hydrothermal synthesis conditions and OSDA molecular information before laboratory experimentation.</span></a></li>
-<li class="card"><a href="projects/solubility/"><span class="card-media"><img src="../media/solubility-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/solubility.mp4"><a href="projects/solubility/"><span class="card-media"><img src="../covers/solubility.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -399,7 +401,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Organic Solubility Prediction with Scientific ML</span><span class="card-sum">Cheminformatics and uncertainty-aware regression using solute/solvent molecular descriptors and temperature to reduce exhaustive experimental solubility screening.</span></a></li>
-<li class="card"><a href="projects/sdl/"><span class="card-media"><img src="../media/sdl-plate.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/clip-sdl-agency.mp4"><a href="projects/sdl/"><span class="card-media"><img src="../covers/sdl.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -413,7 +415,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Self driving laboratories</span><span class="card-sum">Two laboratories where robots run the experiments and AI chooses the next one: an Opentrons OT-2 lab I directed, and an electroplating and color pigment lab.</span></a></li>
-<li class="card"><a href="projects/distillation-lab/"><span class="card-media"><img src="../media/distillation.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/distillation-lab.mp4"><a href="projects/distillation-lab/"><span class="card-media"><img src="../covers/distillation-lab.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -427,7 +429,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Virtual Distillation Laboratory</span><span class="card-sum">An interactive benzene–toluene batch-distillation simulator showing liquid, vapor and distillate composition, temperature, volume and live engineering graphs.</span></a></li>
-<li class="card"><a href="projects/titration/"><span class="card-media"><img src="../media/titration.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/titration.mp4"><a href="projects/titration/"><span class="card-media"><img src="../covers/titration.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -441,7 +443,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Virtual Acid–Base Titration</span><span class="card-sum">A full virtual titration bench where users configure reagents, manipulate glassware, control titrant addition and monitor pH, indicator color and equivalence behavior.</span></a></li>
-<li class="card"><a href="projects/stirred-tank/"><span class="card-media"><img src="../media/video/clip-li-stirred-tank.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/clip-li-stirred-tank.mp4"><a href="projects/stirred-tank/"><span class="card-media"><img src="../covers/stirred-tank.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -455,22 +457,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Turbulent mixing in a stirred tank</span><span class="card-sum">A COMSOL model of how a tracer spreads in a turbulent stirred tank, and how good the mixing is over time.</span></a></li>
-<li class="card"><a href="projects/methane-decomposition/"><span class="card-media"><span class="tile"><svg aria-hidden="true" focusable="false"
-  class="lucide lucide-atom"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <circle cx="12" cy="12" r="1" />
-  <path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z" />
-  <path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z" />
-</svg></span><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/methane-decomposition.mp4"><a href="projects/methane-decomposition/"><span class="card-media"><img src="../covers/methane-decomposition.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -484,20 +471,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Catalytic methane decomposition</span><span class="card-sum">Hydrogen from methane with solid carbon instead of CO₂ emissions.</span></a></li>
-<li class="card"><a href="projects/h2-storage/"><span class="card-media"><span class="tile"><svg aria-hidden="true" focusable="false"
-  class="lucide lucide-zap"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z" />
-</svg></span><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/h2-storage.mp4"><a href="projects/h2-storage/"><span class="card-media"><img src="../covers/h2-storage.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -511,21 +485,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Underground hydrogen storage</span><span class="card-sum">Hydrogen storage in salt caverns for renewable energy, which placed 5th in the EAGE Minus CO₂ Challenge 2024.</span></a></li>
-<li class="card"><a href="projects/q-sludge/"><span class="card-media"><span class="tile"><svg aria-hidden="true" focusable="false"
-  class="lucide lucide-droplets"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z" />
-  <path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" />
-</svg></span><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/q-sludge.mp4"><a href="projects/q-sludge/"><span class="card-media"><img src="../covers/q-sludge.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -539,21 +499,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Q-Sludge wastewater treatment</span><span class="card-sum">A wastewater treatment and sludge valorization model, optimized for cost, energy and environmental impact.</span></a></li>
-<li class="card"><a href="projects/bioethanol/"><span class="card-media"><span class="tile"><svg aria-hidden="true" focusable="false"
-  class="lucide lucide-leaf"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M11 20a10 10 0 0010-10 25.9 25.9 0 00-1.04-7.281 1 1 0 00-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0011 20" />
-  <path d="M2 21a5 5 0 012.911-4.544C7.613 15.212 8.351 15.24 11 13" />
-</svg></span><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/bioethanol.mp4"><a href="projects/bioethanol/"><span class="card-media"><img src="../covers/bioethanol.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -571,13 +517,13 @@
   </div>
 </section>
 <section class="logos" aria-labelledby="wk-title"><div class="wrap">
-  <h2 id="wk-title" class="section-title">Where I have worked and studied.</h2>
-  <ul class="logo-wall"><li title="AISCIA Informatics"><img src="../logos/aiscia.png" alt="AISCIA Informatics" loading="lazy"><span>AISCIA Informatics</span></li><li title="Develop Together Corp"><img src="../logos/develop-together.png" alt="Develop Together Corp" loading="lazy"><span>Develop Together Corp</span></li><li title="Descifer"><img src="../logos/descifer.png" alt="Descifer" loading="lazy"><span>Descifer</span></li><li title="World Learning"><img src="../logos/world-learning.png" alt="World Learning" loading="lazy"><span>World Learning</span></li><li title="Shedio Design Solutions"><img src="../logos/shedio.png" alt="Shedio Design Solutions" loading="lazy"><span>Shedio Design Solutions</span></li><li title="Sonatrach"><img src="../logos/sonatrach.png" alt="Sonatrach" loading="lazy"><span>Sonatrach</span></li><li title="University of Boumerdes"><img src="../logos/umbb.png" alt="University of Boumerdes" loading="lazy"><span>University of Boumerdes</span></li></ul>
-</div></section>
+  <h2 id="wk-title" class="section-title">Where I have worked and studied.</h2></div>
+  <div class="marquee"><ul class="marquee-track"><li title="AISCIA Informatics"><img src="../logos/aiscia.png" alt="AISCIA Informatics" loading="lazy"><span>AISCIA Informatics</span></li><li title="Develop Together Corp"><img src="../logos/develop-together.png" alt="Develop Together Corp" loading="lazy"><span>Develop Together Corp</span></li><li title="Descifer"><img src="../logos/descifer.png" alt="Descifer" loading="lazy"><span>Descifer</span></li><li title="World Learning"><img src="../logos/world-learning.png" alt="World Learning" loading="lazy"><span>World Learning</span></li><li title="Shedio Design Solutions"><img src="../logos/shedio.png" alt="Shedio Design Solutions" loading="lazy"><span>Shedio Design Solutions</span></li><li title="Sonatrach"><img src="../logos/sonatrach.png" alt="Sonatrach" loading="lazy"><span>Sonatrach</span></li><li title="University of Boumerdes"><img src="../logos/umbb.png" alt="University of Boumerdes" loading="lazy"><span>University of Boumerdes</span></li></ul></div>
+</section>
 <section class="experience" id="experience" aria-labelledby="ex-title">
   <div class="wrap two">
     <h2 id="ex-title" class="section-title">Experience.</h2>
-    <div><article class="entry has-logo">
+    <div data-reveal><article class="entry has-logo">
   <span class="entry-logo"><img src="../logos/aiscia.png" alt="" loading="lazy"></span>
   <h3 class="entry-role">Research &amp; Development Engineer, Process Modeling, Optimization &amp; AI</h3>
   <p class="entry-meta">AISCIA Informatics, Doha, Qatar, September 2024 to Present</p>
@@ -646,12 +592,12 @@
   </div>
 </section>
 <section class="logos" aria-labelledby="pa-title"><div class="wrap">
-  <h2 id="pa-title" class="section-title">Partners and clients I have delivered for.</h2>
-  <ul class="logo-wall"><li title="Hamad Bin Khalifa University"><img src="../logos/hbku.png" alt="Hamad Bin Khalifa University" loading="lazy"><span>Hamad Bin Khalifa University</span></li><li title="SCM"><img src="../logos/scm.png" alt="SCM" loading="lazy"><span>SCM</span></li><li title="Texas A&amp;M University at Qatar"><img src="../logos/tamuq.png" alt="Texas A&amp;M University at Qatar" loading="lazy"><span>Texas A&amp;M University at Qatar</span></li><li title="Acceleration Consortium"><img src="../logos/acceleration.png" alt="Acceleration Consortium" loading="lazy"><span>Acceleration Consortium</span></li><li title="KAUST"><img src="../logos/kaust.png" alt="KAUST" loading="lazy"><span>KAUST</span></li><li title="Shell"><img src="../logos/shell.png" alt="Shell" loading="lazy"><span>Shell</span></li><li title="GenSmart"><img src="../logos/gensmart.png" alt="GenSmart" loading="lazy"><span>GenSmart</span></li><li title="Qatar Science and Technology Park"><img src="../logos/qstp.png" alt="Qatar Science and Technology Park" loading="lazy"><span>Qatar Science and Technology Park</span></li></ul>
-</div></section>
+  <h2 id="pa-title" class="section-title">Partners and clients I have delivered for.</h2></div>
+  <div class="marquee"><ul class="marquee-track"><li title="Hamad Bin Khalifa University"><img src="../logos/hbku.png" alt="Hamad Bin Khalifa University" loading="lazy"><span>Hamad Bin Khalifa University</span></li><li title="SCM"><img src="../logos/scm.png" alt="SCM" loading="lazy"><span>SCM</span></li><li title="Texas A&amp;M University at Qatar"><img src="../logos/tamuq.png" alt="Texas A&amp;M University at Qatar" loading="lazy"><span>Texas A&amp;M University at Qatar</span></li><li title="Acceleration Consortium"><img src="../logos/acceleration.png" alt="Acceleration Consortium" loading="lazy"><span>Acceleration Consortium</span></li><li title="KAUST"><img src="../logos/kaust.png" alt="KAUST" loading="lazy"><span>KAUST</span></li><li title="Shell"><img src="../logos/shell.png" alt="Shell" loading="lazy"><span>Shell</span></li><li title="GenSmart"><img src="../logos/gensmart.png" alt="GenSmart" loading="lazy"><span>GenSmart</span></li><li title="Qatar Science and Technology Park"><img src="../logos/qstp.png" alt="Qatar Science and Technology Park" loading="lazy"><span>Qatar Science and Technology Park</span></li></ul></div>
+</section>
 <section class="stack" aria-labelledby="st-title"><div class="wrap">
   <h2 id="st-title" class="section-title">My process engineering toolkit.</h2>
-  <div class="layers">
+  <div class="layers" data-reveal>
     <div class="layer"><div class="layer-head"><h3>Flowsheets</h3><p>Plants, refineries and units</p></div><ul class="tools"><li class="tool"><span class="tool-mark lu"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-factory"
   xmlns="http://www.w3.org/2000/svg"
@@ -725,7 +671,7 @@
     <h2 id="sk-title" class="section-title">Skills.</h2>
     <div>
       <h3 class="sub-title">Technical skills</h3>
-      <dl class="skill-list">
+      <dl class="skill-list" data-reveal>
         <div><dt>Process Simulation</dt><dd>Aspen HYSYS, Aspen Plus, DWSIM, COMSOL Multiphysics, PIPESIM, OLGA, GPS-X, CapdetWorks, AutoCAD Plant 3D, process flow diagrams, sensitivity analysis</dd></div>
         <div><dt>Reaction &amp; Separation Engineering</dt><dd>Reactor modeling, reaction kinetics, catalysis, distillation, gas treatment, separation processes, heat and mass transfer</dd></div>
         <div><dt>Refining &amp; Petrochemicals</dt><dd>Catalytic cracking, catalytic reforming, hydrocracking, refinery integration, natural gas processing, Reid Vapor Pressure, steam methane reforming, methanol synthesis, oligomerization</dd></div>
@@ -745,7 +691,7 @@
 <section class="education" aria-labelledby="ed-title">
   <div class="wrap two">
     <h2 id="ed-title" class="section-title">Education.</h2>
-    <div><article class="entry has-logo">
+    <div data-reveal><article class="entry has-logo">
   <span class="entry-logo"><img src="../logos/umbb.png" alt="" loading="lazy"></span>
   <h3 class="entry-role">Master’s Degree in Process Engineering, Petroleum Refining</h3>
   <p class="entry-meta">Faculty of Hydrocarbons and Chemistry, University of Boumerdes, Algeria, 2022 to 2024, GPA 13.94/20</p>
@@ -764,7 +710,7 @@
 <section class="certs" aria-labelledby="ce-title">
   <div class="wrap two">
     <h2 id="ce-title" class="section-title">Certifications.</h2>
-    <ul class="cert-list">
+    <ul class="cert-list" data-reveal>
       <li class="has-logo"><span class="cert-logo"><img src="../logos/open-university.png" alt="" loading="lazy"></span><span class="cert-name">Sustainable Chemistry</span><span class="cert-org">The Open University, 2026</span></li>
       <li class="has-logo"><span class="cert-logo"><img src="../logos/open-university.png" alt="" loading="lazy"></span><span class="cert-name">Climate Change and Renewable Energy</span><span class="cert-org">The Open University, 2026</span></li>
       <li class="has-logo"><span class="cert-logo"><img src="../logos/unu.png" alt="" loading="lazy"></span><span class="cert-name">Net Zero 101: What, Why and How</span><span class="cert-org">United Nations University, 2026</span></li>
@@ -781,7 +727,7 @@
 <section class="volunteering" aria-labelledby="vo-title">
   <div class="wrap two">
     <h2 id="vo-title" class="section-title">Volunteering.</h2>
-    <div><article class="entry">
+    <div data-reveal><article class="entry">
   
   <h3 class="entry-role">UPG Sustainability Leader &amp; Volunteer Member, United People Global</h3>
   <p class="entry-meta">January 2025 to Present</p>
@@ -814,7 +760,7 @@
 <section class="awards" aria-labelledby="aw-title">
   <div class="wrap two">
     <h2 id="aw-title" class="section-title">Recognition.</h2>
-    <ul class="award-list single">
+    <ul class="award-list single" data-reveal>
       <li><p class="award-what">Accepted Poster, AI4X Accelerate Conference 2026, Singapore</p><p>Scalable Low Cost Laboratory Automation: A Digital Twin Integrated Robotic Platform for Autonomous Liquid Handling.</p></li>
       <li class="has-logo"><span class="award-logo"><img src="../logos/xylem.png" alt="" loading="lazy"></span><p class="award-what">Grand Prize Winner, University Division, Xylem Global Student Innovation Challenge, United States, 2024</p><p>Won with “The Blue: Immersive Water Conservation Learning Experience”, a water conservation solution, against more than 4,400 students from 150 countries.</p></li>
       <li class="has-logo"><span class="award-logo"><img src="../logos/eage.png" alt="" loading="lazy"></span><p class="award-what">5th Place, EAGE Minus CO₂ Challenge, Netherlands, 2024</p><p>Proposed a low carbon energy storage concept for Canada that combines compressed air energy storage with underground hydrogen storage in salt caverns.</p></li>
@@ -824,7 +770,7 @@
 </section>
 <section class="other-roles" aria-labelledby="or-title"><div class="wrap">
   <h2 id="or-title" class="section-title">Related roles I also do.</h2>
-  <ul class="role-chips"><li><a href="../environmental/">Environmental Engineer</a></li><li><a href="../rnd/">Lead Research &amp; Development Engineer</a></li></ul>
+  <ul class="role-chips" data-reveal><li><a href="../environmental/">Environmental Engineer</a></li><li><a href="../rnd/">Lead Research &amp; Development Engineer</a></li></ul>
 </div></section></main>
 <footer class="end" id="contact">
   <div class="wrap">

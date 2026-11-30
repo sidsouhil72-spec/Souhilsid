@@ -77,6 +77,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -90,7 +91,7 @@
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">What I did.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>AISCIA is a spinoff of the Qatar Environment and Energy Research Institute, supported by Hamad Bin Khalifa University. When I joined, none of its software, laboratories or digital twins existed. I report directly to the CEO and lead a team of 3 to 4 researchers, engineers and developers while writing core code.</p>
       <p>I created CEID, the Cooperative Explorer for Inverse Design: Bayesian optimization with BoTorch, multi objective Pareto search and hard constraints, connected to 8 scientific tools including Aspen HYSYS, Aspen Plus, FactSage, openLCA and the Amsterdam Modeling Suite.</p>
       <p>Inside CEID I invented LLM as an Optimizer, which uses a large language model as the search engine. It reached inverse design targets in 5 to 6 trials, where BoTorch Bayesian optimization and Sobol sampling needed 10 to 20.</p>
@@ -105,8 +106,8 @@
 <section class="selected">
   <div class="wrap">
     <h2 class="section-title">Projects.</h2>
-    <ul class="cards">
-<li class="card"><a href="../../projects/llm-optimizer/"><span class="card-media"><img src="../../media/llm-optimizer-pareto.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+    <ul class="cards" data-reveal>
+<li class="card" data-preview="../../media/video/llm-optimizer.mp4"><a href="../../projects/llm-optimizer/"><span class="card-media"><img src="../../covers/llm-optimizer.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -120,7 +121,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">LLM as an Optimizer</span><span class="card-sum">An optimization algorithm I invented that uses a large language model as the search engine. It reached inverse design targets in 5 to 6 trials, where Bayesian optimization needed 10 to 20.</span></a></li>
-<li class="card"><a href="../../projects/ceid/"><span class="card-media"><img src="../../media/ceid-progress.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../../media/video/ceid.mp4"><a href="../../projects/ceid/"><span class="card-media"><img src="../../covers/ceid.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -134,7 +135,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">CEID inverse design engine</span><span class="card-sum">The Cooperative Explorer for Inverse Design: Bayesian optimization connected to 8 scientific simulators, which I built as sole architect and developer.</span></a></li>
-<li class="card"><a href="../../projects/aiscia-platform/"><span class="card-media"><img src="../../media/aiscia-platform-predict.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../../media/video/aiscia-platform.mp4"><a href="../../projects/aiscia-platform/"><span class="card-media"><img src="../../covers/aiscia-platform.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -148,7 +149,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">AISCIA Platform</span><span class="card-sum">A no code machine learning web application that lets researchers train, evaluate and use predictive models on their own data.</span></a></li>
-<li class="card"><a href="../../projects/lab-twins/"><span class="card-media"><img src="../../media/lab-twin.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../../media/video/clip-labtwin-web.mp4"><a href="../../projects/lab-twins/"><span class="card-media"><img src="../../covers/lab-twins.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -162,7 +163,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Digital twins of 2 robotic laboratories</span><span class="card-sum">Browser based 3D twins that stay in sync with the robots in both directions and allow remote supervision from anywhere.</span></a></li>
-<li class="card"><a href="../../projects/sdl/"><span class="card-media"><img src="../../media/sdl-plate.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../../media/video/clip-sdl-agency.mp4"><a href="../../projects/sdl/"><span class="card-media"><img src="../../covers/sdl.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -176,7 +177,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Self driving laboratories</span><span class="card-sum">Two laboratories where robots run the experiments and AI chooses the next one: an Opentrons OT-2 lab I directed, and an electroplating and color pigment lab.</span></a></li>
-<li class="card"><a href="../../projects/rainbot/"><span class="card-media"><img src="../../media/rainbot-robot.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../../media/video/clip-rainbot-robot.mp4"><a href="../../projects/rainbot/"><span class="card-media"><img src="../../covers/rainbot.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -190,7 +191,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">RAINBOT</span><span class="card-sum">A liquid handling robot with a synchronized digital twin, built for under US$1,300: about 10 times less than commercial systems.</span></a></li>
-<li class="card"><a href="../../projects/waterai/"><span class="card-media"><img src="../../media/waterai-lca.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../../media/video/clip-waterai-pfas.mp4"><a href="../../projects/waterai/"><span class="card-media"><img src="../../covers/waterai.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  

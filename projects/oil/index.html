@@ -77,6 +77,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -85,11 +86,11 @@
     <p class="hero-lede">Large-scale multi-sensor machine-learning workflow for predicting an Oil Degradation Index while screening target leakage and reporting prediction uncertainty.</p>
   </div>
 </section>
-<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../media/oil-hero.webp"><source src="../../media/video/oil.mp4" type="video/mp4"></video><figcaption>Project overview film</figcaption></figure>
+<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../covers/oil.jpg"><source src="../../media/video/oil.mp4" type="video/mp4"></video><figcaption>Project overview film</figcaption></figure>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>This project develops a data-driven framework for estimating lubricant degradation from heterogeneous oil-condition monitoring data. Instead of interpreting viscosity, density, moisture, particles, temperature and dielectric response independently, the model learns their combined nonlinear relationship with an Oil Degradation Index and provides an additional uncertainty indicator.</p>
       <p>I consolidated approximately 258,646 observations with 19 recorded variables, assessed data completeness and anomalous values, grouped features by engineering meaning, screened leakage-prone variables, prepared the numerical predictors and trained an MLP regression model. Performance was assessed on training and test data, while an uncertainty estimate was retained alongside the predicted degradation index.</p>
       <p>The reported model achieved train R² ≈ 0.955 with RMSE ≈ 0.77 and test R² ≈ 0.940 with RMSE ≈ 0.85, indicating a relatively small performance drop under the documented evaluation procedure. A mean uncertainty of about 0.658 was also reported, enabling predictions to be interpreted together with a confidence-related indicator.</p>

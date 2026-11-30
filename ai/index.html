@@ -79,14 +79,16 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
-<section class="hero role-hero">
+<section class="hero hero-main role-hero">
+  <div class="hero-bg" aria-hidden="true"><img src="../hero/ceid.jpg" alt="" class="on"><img src="../hero/rainbot.jpg" alt="" loading="lazy"><img src="../hero/sdl.jpg" alt="" loading="lazy"><img src="../hero/llm-optimizer.jpg" alt="" loading="lazy"></div><div class="hero-shade" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="hero-name">Souhil Sid</p>
-      <h1 class="hero-claim">Applied AI Scientist / Engineer</h1>
-      <p class="hero-lede">I build AI that decides which experiment or simulation to run next, so research reaches its target in fewer and cheaper steps.</p>
-      <p class="actions"><a class="button" href="../cv/Souhil-Sid-CV-Applied-AI.pdf" download><svg aria-hidden="true" focusable="false"
+      <p class="hero-name line"><span>Souhil Sid</span></p>
+      <h1 class="hero-claim"><span class="line"><span>Applied AI Scientist / Engineer</span></span></h1>
+      <p class="hero-lede line"><span>I build AI that decides which experiment or simulation to run next, so research reaches its target in fewer and cheaper steps.</span></p>
+      <p class="actions line"><span><a class="button" href="../cv/Souhil-Sid-CV-Applied-AI.pdf" download><svg aria-hidden="true" focusable="false"
   class="lucide lucide-download"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -115,12 +117,12 @@
 >
   <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
   <rect x="2" y="4" width="20" height="16" rx="2" />
-</svg><span>Email me</span></a></p>
+</svg><span>Email me</span></a></span></p>
     </div>
-    <figure class="hero-photo"><img src="../media/souhil-leap.jpg" alt="Souhil Sid"></figure>
+    <figure class="hero-portrait"><span class="ring" aria-hidden="true"></span><img src="../media/souhil-cutout.webp" alt="Portrait of Souhil Sid" width="800" height="800"></figure>
   </div>
 </section>
-<section class="metrics" aria-label="In numbers"><div class="wrap"><dl>
+<section class="metrics" aria-label="In numbers"><div class="wrap"><dl data-reveal>
   <div><dt>5 to 6</dt><dd>trials to target with LLM as an Optimizer</dd></div>
   <div><dt>8</dt><dd>scientific simulators connected to CEID</dd></div>
   <div><dt>2</dt><dd>self driving laboratories built</dd></div>
@@ -129,12 +131,12 @@
 <section class="about" id="about" aria-labelledby="ab-title">
   <div class="wrap two">
     <h2 id="ab-title" class="section-title">About me.</h2>
-    <div class="prose"><p>Applied AI engineer with more than 6 years of experience building AI, optimization, simulation and digital twin systems for engineering design, with a Master’s degree in Process Engineering. As the founding R&amp;D engineer at AISCIA Informatics in Doha, designed and built CEID from scratch: an inverse design and design space exploration framework that couples Bayesian optimization and machine learning surrogate models with physics based simulators. Also invented LLM as an Optimizer, an algorithm that uses a large language model as the search engine and reaches inverse design targets in 5 to 6 trials, where BoTorch Bayesian optimization and Sobol sampling need 10 to 20.</p><p>Turns research into working prototypes and deployed systems. Shipped a no code machine learning platform on Microsoft Azure, 2 self driving laboratories, and real time digital twins that run experiments in closed loop with the optimizer. Has delivered more than 15 R&amp;D projects with more than 8 partners, including Hamad Bin Khalifa University, the Acceleration Consortium at the University of Toronto, Texas A&amp;M University, KAUST, Shell and SCM. Has also trained reinforcement learning agents for robotic control in simulated environments. Leads and mentors a multidisciplinary team of 3 to 4, writes production Python, and is second author of the 2026 RAINBOT preprint. Motivated to apply these methods to semiconductor design, compute architecture exploration and in silico experimentation.</p></div>
+    <div class="prose" data-reveal><p>Applied AI engineer with more than 6 years of experience building AI, optimization, simulation and digital twin systems for engineering design, with a Master’s degree in Process Engineering. As the founding R&amp;D engineer at AISCIA Informatics in Doha, designed and built CEID from scratch: an inverse design and design space exploration framework that couples Bayesian optimization and machine learning surrogate models with physics based simulators. Also invented LLM as an Optimizer, an algorithm that uses a large language model as the search engine and reaches inverse design targets in 5 to 6 trials, where BoTorch Bayesian optimization and Sobol sampling need 10 to 20.</p><p>Turns research into working prototypes and deployed systems. Shipped a no code machine learning platform on Microsoft Azure, 2 self driving laboratories, and real time digital twins that run experiments in closed loop with the optimizer. Has delivered more than 15 R&amp;D projects with more than 8 partners, including Hamad Bin Khalifa University, the Acceleration Consortium at the University of Toronto, Texas A&amp;M University, KAUST, Shell and SCM. Has also trained reinforcement learning agents for robotic control in simulated environments. Leads and mentors a multidisciplinary team of 3 to 4, writes production Python, and is second author of the 2026 RAINBOT preprint. Motivated to apply these methods to semiconductor design, compute architecture exploration and in silico experimentation.</p></div>
   </div>
 </section>
 <section class="flow" aria-labelledby="fl-title"><div class="wrap">
   <h2 id="fl-title" class="section-title">How my AI finds answers in fewer trials.</h2>
-  <ol class="flow-steps loop">
+  <ol class="flow-steps loop" data-reveal>
     <li><span class="flow-icon"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-database"
   xmlns="http://www.w3.org/2000/svg"
@@ -245,8 +247,8 @@
 <section class="selected" id="projects" aria-labelledby="pr-title">
   <div class="wrap">
     <h2 id="pr-title" class="section-title">Projects.</h2>
-    <ul class="cards">
-<li class="card"><a href="projects/llm-optimizer/"><span class="card-media"><img src="../media/llm-optimizer-pareto.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+    <ul class="cards" data-reveal>
+<li class="card" data-preview="../media/video/llm-optimizer.mp4"><a href="projects/llm-optimizer/"><span class="card-media"><img src="../covers/llm-optimizer.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -260,7 +262,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">LLM as an Optimizer</span><span class="card-sum">An optimization algorithm I invented that uses a large language model as the search engine. It reached inverse design targets in 5 to 6 trials, where Bayesian optimization needed 10 to 20.</span></a></li>
-<li class="card"><a href="projects/ceid/"><span class="card-media"><img src="../media/ceid-progress.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/ceid.mp4"><a href="projects/ceid/"><span class="card-media"><img src="../covers/ceid.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -274,7 +276,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">CEID inverse design engine</span><span class="card-sum">The Cooperative Explorer for Inverse Design: Bayesian optimization connected to 8 scientific simulators, which I built as sole architect and developer.</span></a></li>
-<li class="card"><a href="projects/rainbot/"><span class="card-media"><img src="../media/rainbot-robot.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/clip-rainbot-robot.mp4"><a href="projects/rainbot/"><span class="card-media"><img src="../covers/rainbot.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -288,7 +290,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">RAINBOT</span><span class="card-sum">A liquid handling robot with a synchronized digital twin, built for under US$1,300: about 10 times less than commercial systems.</span></a></li>
-<li class="card"><a href="projects/sdl/"><span class="card-media"><img src="../media/sdl-plate.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/clip-sdl-agency.mp4"><a href="projects/sdl/"><span class="card-media"><img src="../covers/sdl.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -302,7 +304,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Self driving laboratories</span><span class="card-sum">Two laboratories where robots run the experiments and AI chooses the next one: an Opentrons OT-2 lab I directed, and an electroplating and color pigment lab.</span></a></li>
-<li class="card"><a href="projects/aiscia-platform/"><span class="card-media"><img src="../media/aiscia-platform-predict.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/aiscia-platform.mp4"><a href="projects/aiscia-platform/"><span class="card-media"><img src="../covers/aiscia-platform.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -316,7 +318,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">AISCIA Platform</span><span class="card-sum">A no code machine learning web application that lets researchers train, evaluate and use predictive models on their own data.</span></a></li>
-<li class="card"><a href="projects/waterai/"><span class="card-media"><img src="../media/waterai-lca.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/clip-waterai-pfas.mp4"><a href="projects/waterai/"><span class="card-media"><img src="../covers/waterai.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -330,7 +332,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">WaterAI</span><span class="card-sum">Picks water treatment adsorbents by how well they work and by their life cycle impact, so the best performer is not assumed to be the most sustainable.</span></a></li>
-<li class="card"><a href="projects/lab-twins/"><span class="card-media"><img src="../media/lab-twin.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/clip-labtwin-web.mp4"><a href="projects/lab-twins/"><span class="card-media"><img src="../covers/lab-twins.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -344,7 +346,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Digital twins of 2 robotic laboratories</span><span class="card-sum">Browser based 3D twins that stay in sync with the robots in both directions and allow remote supervision from anywhere.</span></a></li>
-<li class="card"><a href="projects/distillation-ml/"><span class="card-media"><img src="../media/distillation-poster.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/distillation-ml.mp4"><a href="projects/distillation-ml/"><span class="card-media"><img src="../covers/distillation-ml.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -358,7 +360,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Distillation Vapour-Pressure ML Platform</span><span class="card-sum">Interactive Python/Streamlit engineering application that deploys an ONNX linear-regression model to predict vapour pressure from 17 distillation operating variables.</span></a></li>
-<li class="card"><a href="projects/zeolite/"><span class="card-media"><img src="../media/zeolite-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/zeolite.mp4"><a href="projects/zeolite/"><span class="card-media"><img src="../covers/zeolite.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -372,7 +374,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">AI-Driven Zeolite Synthesis Prediction</span><span class="card-sum">Materials-informatics workflow that predicts zeolite framework topology from precursor-gel chemistry, hydrothermal synthesis conditions and OSDA molecular information before laboratory experimentation.</span></a></li>
-<li class="card"><a href="projects/solubility/"><span class="card-media"><img src="../media/solubility-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/solubility.mp4"><a href="projects/solubility/"><span class="card-media"><img src="../covers/solubility.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -386,7 +388,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Organic Solubility Prediction with Scientific ML</span><span class="card-sum">Cheminformatics and uncertainty-aware regression using solute/solvent molecular descriptors and temperature to reduce exhaustive experimental solubility screening.</span></a></li>
-<li class="card"><a href="projects/oil/"><span class="card-media"><img src="../media/oil-hero.webp" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/oil.mp4"><a href="projects/oil/"><span class="card-media"><img src="../covers/oil.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -400,7 +402,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Oil Degradation &amp; Condition Monitoring</span><span class="card-sum">Large-scale multi-sensor machine-learning workflow for predicting an Oil Degradation Index while screening target leakage and reporting prediction uncertainty.</span></a></li>
-<li class="card"><a href="projects/solarinc/"><span class="card-media"><img src="../media/solarinc-hero.png" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/solarinc-demo.mp4"><a href="projects/solarinc/"><span class="card-media"><img src="../covers/solarinc.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -414,25 +416,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Solarinc: AI-Powered Solar Digital Twin</span><span class="card-sum">Intelligent solar-energy monitoring and optimization platform combining AI, digital twins, IoT telemetry, computer vision and predictive analytics for photovoltaic assets.</span></a></li>
-<li class="card"><a href="projects/rl-warehouse/"><span class="card-media"><span class="tile"><svg aria-hidden="true" focusable="false"
-  class="lucide lucide-bot"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12 8V4H8" />
-  <rect width="16" height="12" x="4" y="8" rx="2" />
-  <path d="M2 14h2" />
-  <path d="M20 14h2" />
-  <path d="M15 13v2" />
-  <path d="M9 13v2" />
-</svg></span><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/rl-warehouse.mp4"><a href="projects/rl-warehouse/"><span class="card-media"><img src="../covers/rl-warehouse.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -446,20 +430,7 @@
 >
   <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
 </svg></span></span><span class="card-title">Reinforcement learning warehouse robots</span><span class="card-sum">Robots that learned to run a warehouse inside a Unity simulation before touching real hardware.</span></a></li>
-<li class="card"><a href="projects/heat-exchanger-twin/"><span class="card-media"><span class="tile"><svg aria-hidden="true" focusable="false"
-  class="lucide lucide-zap"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z" />
-</svg></span><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
+<li class="card" data-preview="../media/video/heat-exchanger-twin.mp4"><a href="projects/heat-exchanger-twin/"><span class="card-media"><img src="../covers/heat-exchanger-twin.jpg" alt="" loading="lazy"><span class="play" aria-label="Has a video"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-play"
   xmlns="http://www.w3.org/2000/svg"
  
@@ -477,13 +448,13 @@
   </div>
 </section>
 <section class="logos" aria-labelledby="wk-title"><div class="wrap">
-  <h2 id="wk-title" class="section-title">Where I have worked and studied.</h2>
-  <ul class="logo-wall"><li title="AISCIA Informatics"><img src="../logos/aiscia.png" alt="AISCIA Informatics" loading="lazy"><span>AISCIA Informatics</span></li><li title="Develop Together Corp"><img src="../logos/develop-together.png" alt="Develop Together Corp" loading="lazy"><span>Develop Together Corp</span></li><li title="Descifer"><img src="../logos/descifer.png" alt="Descifer" loading="lazy"><span>Descifer</span></li><li title="World Learning"><img src="../logos/world-learning.png" alt="World Learning" loading="lazy"><span>World Learning</span></li><li title="Shedio Design Solutions"><img src="../logos/shedio.png" alt="Shedio Design Solutions" loading="lazy"><span>Shedio Design Solutions</span></li><li title="Sonatrach"><img src="../logos/sonatrach.png" alt="Sonatrach" loading="lazy"><span>Sonatrach</span></li><li title="University of Boumerdes"><img src="../logos/umbb.png" alt="University of Boumerdes" loading="lazy"><span>University of Boumerdes</span></li></ul>
-</div></section>
+  <h2 id="wk-title" class="section-title">Where I have worked and studied.</h2></div>
+  <div class="marquee"><ul class="marquee-track"><li title="AISCIA Informatics"><img src="../logos/aiscia.png" alt="AISCIA Informatics" loading="lazy"><span>AISCIA Informatics</span></li><li title="Develop Together Corp"><img src="../logos/develop-together.png" alt="Develop Together Corp" loading="lazy"><span>Develop Together Corp</span></li><li title="Descifer"><img src="../logos/descifer.png" alt="Descifer" loading="lazy"><span>Descifer</span></li><li title="World Learning"><img src="../logos/world-learning.png" alt="World Learning" loading="lazy"><span>World Learning</span></li><li title="Shedio Design Solutions"><img src="../logos/shedio.png" alt="Shedio Design Solutions" loading="lazy"><span>Shedio Design Solutions</span></li><li title="Sonatrach"><img src="../logos/sonatrach.png" alt="Sonatrach" loading="lazy"><span>Sonatrach</span></li><li title="University of Boumerdes"><img src="../logos/umbb.png" alt="University of Boumerdes" loading="lazy"><span>University of Boumerdes</span></li></ul></div>
+</section>
 <section class="experience" id="experience" aria-labelledby="ex-title">
   <div class="wrap two">
     <h2 id="ex-title" class="section-title">Experience.</h2>
-    <div><article class="entry has-logo">
+    <div data-reveal><article class="entry has-logo">
   <span class="entry-logo"><img src="../logos/aiscia.png" alt="" loading="lazy"></span>
   <h3 class="entry-role">Research &amp; Development Engineer, Applied AI and Optimization</h3>
   <p class="entry-meta">AISCIA Informatics, Doha, Qatar, September 2024 to Present</p>
@@ -582,12 +553,12 @@
   </div>
 </section>
 <section class="logos" aria-labelledby="pa-title"><div class="wrap">
-  <h2 id="pa-title" class="section-title">Partners and clients I have delivered for.</h2>
-  <ul class="logo-wall"><li title="Hamad Bin Khalifa University"><img src="../logos/hbku.png" alt="Hamad Bin Khalifa University" loading="lazy"><span>Hamad Bin Khalifa University</span></li><li title="SCM"><img src="../logos/scm.png" alt="SCM" loading="lazy"><span>SCM</span></li><li title="Texas A&amp;M University at Qatar"><img src="../logos/tamuq.png" alt="Texas A&amp;M University at Qatar" loading="lazy"><span>Texas A&amp;M University at Qatar</span></li><li title="Acceleration Consortium"><img src="../logos/acceleration.png" alt="Acceleration Consortium" loading="lazy"><span>Acceleration Consortium</span></li><li title="KAUST"><img src="../logos/kaust.png" alt="KAUST" loading="lazy"><span>KAUST</span></li><li title="Shell"><img src="../logos/shell.png" alt="Shell" loading="lazy"><span>Shell</span></li><li title="GenSmart"><img src="../logos/gensmart.png" alt="GenSmart" loading="lazy"><span>GenSmart</span></li><li title="Qatar Science and Technology Park"><img src="../logos/qstp.png" alt="Qatar Science and Technology Park" loading="lazy"><span>Qatar Science and Technology Park</span></li></ul>
-</div></section>
+  <h2 id="pa-title" class="section-title">Partners and clients I have delivered for.</h2></div>
+  <div class="marquee"><ul class="marquee-track"><li title="Hamad Bin Khalifa University"><img src="../logos/hbku.png" alt="Hamad Bin Khalifa University" loading="lazy"><span>Hamad Bin Khalifa University</span></li><li title="SCM"><img src="../logos/scm.png" alt="SCM" loading="lazy"><span>SCM</span></li><li title="Texas A&amp;M University at Qatar"><img src="../logos/tamuq.png" alt="Texas A&amp;M University at Qatar" loading="lazy"><span>Texas A&amp;M University at Qatar</span></li><li title="Acceleration Consortium"><img src="../logos/acceleration.png" alt="Acceleration Consortium" loading="lazy"><span>Acceleration Consortium</span></li><li title="KAUST"><img src="../logos/kaust.png" alt="KAUST" loading="lazy"><span>KAUST</span></li><li title="Shell"><img src="../logos/shell.png" alt="Shell" loading="lazy"><span>Shell</span></li><li title="GenSmart"><img src="../logos/gensmart.png" alt="GenSmart" loading="lazy"><span>GenSmart</span></li><li title="Qatar Science and Technology Park"><img src="../logos/qstp.png" alt="Qatar Science and Technology Park" loading="lazy"><span>Qatar Science and Technology Park</span></li></ul></div>
+</section>
 <section class="stack" aria-labelledby="st-title"><div class="wrap">
   <h2 id="st-title" class="section-title">The system I build.</h2>
-  <div class="layers">
+  <div class="layers" data-reveal>
     <div class="layer"><div class="layer-head"><h3>Interface</h3><p>Web platforms that researchers use</p></div><ul class="tools"><li class="tool"><span class="tool-mark si"><svg aria-hidden="true" focusable="false" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></svg></span><span class="tool-name">React</span></li><li class="tool"><span class="tool-mark si"><svg aria-hidden="true" focusable="false" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M10.773 2.878c-.013 1.434.322 4.624.445 5.734l-8.558 3.83c-.56-.959-.98-2.304-1.237-3.38l-.06.027c-.205.09-.406.053-.494-.088l-.011-.018-.82-1.506c-.058-.105-.05-.252.024-.392a.78.78 0 0 1 .358-.331l9.824-4.207c.146-.064.299-.063.4.004.106.062.127.128.13.327Zm.68 7c.523 1.97.675 2.412.832 2.818l-7.263 3.7a19.35 19.35 0 0 1-1.81-2.83l8.24-3.689Zm12.432 8.786h.003c.283.402-.047.657-.153.698l-.947.37c.037.125.035.319-.217.414l-.736.287c-.229.09-.398-.059-.42-.2l-.025-.125c-4.427 1.784-7.94 1.685-10.696.647-1.981-.745-3.576-1.983-4.846-3.379l6.948-3.54c.721 1.431 1.586 2.454 2.509 3.178 2.086 1.638 4.415 1.712 5.793 1.563l-.047-.233c-.015-.077.007-.135.086-.165l.734-.288a.302.302 0 0 1 .342.086l.748-.288a.306.306 0 0 1 .341.086l.583.89Z"/></svg></span><span class="tool-name">Flask</span></li><li class="tool"><span class="tool-mark si"><svg aria-hidden="true" focusable="false" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M.38 0a.268.268 0 0 0-.256.332l2.894 11.716a.268.268 0 0 0 .01.04l2.89 11.708a.268.268 0 0 0 .447.128L23.802 7.15a.268.268 0 0 0-.112-.45l-5.784-1.667a.268.268 0 0 0-.123-.035L6.38 1.715a.268.268 0 0 0-.144-.04L.456.01A.268.268 0 0 0 .38 0zm.374.654L5.71 2.08 1.99 5.664zM6.61 2.34l4.864 1.4-3.65 3.515zm-.522.12l1.217 4.926-4.877-1.4zm6.28 1.538l4.878 1.404-3.662 3.53zm-.52.13l1.208 4.9-4.853-1.392zm6.3 1.534l4.947 1.424-3.715 3.574zm-.524.12l1.215 4.926-4.876-1.398zm-15.432.696l4.964 1.424-3.726 3.586zM8.047 8.15l4.877 1.4-3.66 3.527zm-.518.137l1.236 5.017-4.963-1.432zm6.274 1.535l4.965 1.425-3.73 3.586zm-.52.127l1.235 5.012-4.958-1.43zm-9.63 2.438l4.873 1.406-3.656 3.523zm5.854 1.687l4.863 1.403-3.648 3.51zm-.54.04l1.214 4.927-4.875-1.4zm-3.896 4.02l5.037 1.442-3.782 3.638z"/></svg></span><span class="tool-name">Three.js</span></li><li class="tool"><span class="tool-mark img"><img src="../logos/t-azure.png" alt="" loading="lazy"></span><span class="tool-name">Microsoft Azure</span></li></ul></div>
     <div class="layer"><div class="layer-head"><h3>Decision</h3><p>AI that chooses the next experiment</p></div><ul class="tools"><li class="tool"><span class="tool-mark lu"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-sparkles"
@@ -632,7 +603,7 @@
     <h2 id="sk-title" class="section-title">Skills.</h2>
     <div>
       <h3 class="sub-title">Technical skills</h3>
-      <dl class="skill-list">
+      <dl class="skill-list" data-reveal>
         <div><dt>Optimization &amp; Design Space Exploration</dt><dd>Bayesian optimization, BoTorch, Gaussian processes, SAASBO, EI, PI, UCB, multi objective and constrained optimization, Pareto analysis, inverse design, LLM based optimization, Sobol sampling, DOE, RSM</dd></div>
         <div><dt>Machine Learning &amp; Surrogate Modeling</dt><dd>Python, PyTorch, TensorFlow, Keras, scikit learn, reinforcement learning, surrogate models, regression, classification, deep learning, computer vision, feature engineering, model evaluation, active learning, large language models</dd></div>
         <div><dt>Software Engineering</dt><dd>Python, JavaScript, C#, R, SQL, Flask, REST APIs, React.js, MySQL, Microsoft Azure, Git, GitHub, code review, modular software architecture</dd></div>
@@ -651,7 +622,7 @@
 <section class="education" aria-labelledby="ed-title">
   <div class="wrap two">
     <h2 id="ed-title" class="section-title">Education.</h2>
-    <div><article class="entry has-logo">
+    <div data-reveal><article class="entry has-logo">
   <span class="entry-logo"><img src="../logos/umbb.png" alt="" loading="lazy"></span>
   <h3 class="entry-role">Master’s Degree in Process Engineering, Petroleum Refining</h3>
   <p class="entry-meta">Faculty of Hydrocarbons and Chemistry, University of Boumerdes, Algeria, 2022 to 2024, GPA 13.94/20</p>
@@ -670,7 +641,7 @@
 <section class="certs" aria-labelledby="ce-title">
   <div class="wrap two">
     <h2 id="ce-title" class="section-title">Certifications.</h2>
-    <ul class="cert-list">
+    <ul class="cert-list" data-reveal>
       <li class="has-logo"><span class="cert-logo"><img src="../logos/ibm.png" alt="" loading="lazy"></span><span class="cert-name">AI for Sustainability</span><span class="cert-org">IBM, 2026</span></li>
       <li class="has-logo"><span class="cert-logo"><img src="../logos/ibm.png" alt="" loading="lazy"></span><span class="cert-name">Fundamentals of Sustainability and Technology</span><span class="cert-org">IBM, 2026</span></li>
       <li class="has-logo"><span class="cert-logo"><img src="../logos/unu.png" alt="" loading="lazy"></span><span class="cert-name">Net Zero 101: What, Why and How</span><span class="cert-org">United Nations University, 2026</span></li>
@@ -694,7 +665,7 @@
 <section class="volunteering" aria-labelledby="vo-title">
   <div class="wrap two">
     <h2 id="vo-title" class="section-title">Volunteering.</h2>
-    <div><article class="entry">
+    <div data-reveal><article class="entry">
   
   <h3 class="entry-role">UPG Sustainability Leader &amp; Volunteer Member, United People Global</h3>
   <p class="entry-meta">January 2025 to Present</p>
@@ -741,7 +712,7 @@
 <section class="awards" aria-labelledby="aw-title">
   <div class="wrap two">
     <h2 id="aw-title" class="section-title">Recognition.</h2>
-    <ul class="award-list single">
+    <ul class="award-list single" data-reveal>
       <li><p class="award-what">2nd Place, Best Project Idea, NAMA Social Entrepreneurship Award, Qatar, 2026</p><p>Awarded for HARRIK, a movement based educational game for children that uses computer vision.</p></li>
       <li><p class="award-what">Accepted Poster, AI4X 2026</p><p>Scalable Low Cost Laboratory Automation: A Digital Twin Integrated Robotic Platform for Autonomous Liquid Handling.</p></li>
       <li class="has-logo"><span class="award-logo"><img src="../logos/xylem.png" alt="" loading="lazy"></span><p class="award-what">Grand Prize Winner, University Division, Xylem Global Student Innovation Challenge, United States, 2024</p><p>Won with “The Blue: Immersive Water Conservation Learning Experience”, a gamified water conservation platform, against more than 4,400 students from 150 countries and nearly 260 team projects judged by Xylem and EarthEcho International.</p></li>
@@ -754,7 +725,7 @@
 </section>
 <section class="other-roles" aria-labelledby="or-title"><div class="wrap">
   <h2 id="or-title" class="section-title">Related roles I also do.</h2>
-  <ul class="role-chips"><li><a href="../rnd/">Lead Research &amp; Development Engineer</a></li><li><a href="../research/">RDI Research Specialist</a></li><li><a href="../digital-twins/">Senior Digital Twins Engineer</a></li></ul>
+  <ul class="role-chips" data-reveal><li><a href="../rnd/">Lead Research &amp; Development Engineer</a></li><li><a href="../research/">RDI Research Specialist</a></li><li><a href="../digital-twins/">Senior Digital Twins Engineer</a></li></ul>
 </div></section></main>
 <footer class="end" id="contact">
   <div class="wrap">

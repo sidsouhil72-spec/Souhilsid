@@ -79,6 +79,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -101,11 +102,11 @@
     <p class="hero-lede">Industrial-scale Aspen HYSYS V11 refinery model connecting crude characterization, atmospheric and vacuum separation, conversion units, naphtha upgrading, gasoline-component production and internal hydrogen generation.</p>
   </div>
 </section>
-<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../media/refinery-poster.jpg"><source src="../../../media/integrated-refinery.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
+<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../covers/refinery.jpg"><source src="../../../media/integrated-refinery.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>This project develops an integrated petroleum-refinery flowsheet in Aspen HYSYS V11. Rather than treating individual units independently, the model links upstream separation, catalytic and thermal conversion, hydrotreating, gasoline upgrading and hydrogen production so material from one section becomes the feed to the next. The simulated pathway covers crude-oil characterization and preparation, CDU, VDU, hydrocracking, FCC, visbreaking, naphtha hydrotreating, catalytic reforming, light-naphtha isomerization and alkylation.</p>
       <p>I built the refinery from crude-assay characterization through primary fractionation and upgrading. The CDU processes about 450,700 kg/h of crude and produces naphtha, kerosene, diesel, atmospheric gas oil and residue. Atmospheric residue is routed to vacuum distillation; heavy gas-oil fractions are sent toward upgrading, while the remaining refinery sections represent hydrocracking, FCC, visbreaking, NHT, reforming, isomerization and alkylation. Product quality and hydrogen integration are evaluated at refinery scale.</p>
       <p>The model provides an industrial-scale platform for studying refinery-wide material flows and product upgrading. In the recorded case, catalytic reforming produces reformate around RON 108 and approximately 4,095 Sm³/h of net hydrogen. The integrated model also exposes the validation tasks that matter before optimization or economic work, including petroleum-lump mapping, reaction-set assignments and selected pressure definitions.</p>

@@ -79,6 +79,7 @@
 </svg></button>
   </div>
 </header>
+<div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
 <section class="hero page-hero">
   <div class="wrap">
@@ -101,11 +102,11 @@
     <p class="hero-lede">Complete three-dimensional COMSOL model of a baffled shell-and-tube heat exchanger coupling turbulent flow, conjugate heat transfer and near-wall diagnostics.</p>
   </div>
 </section>
-<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../media/exchanger-poster.jpg"><source src="../../../media/heat-exchanger-cfd.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
+<figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../covers/exchanger-cfd.jpg"><source src="../../../media/heat-exchanger-cfd.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
-    <div class="prose">
+    <div class="prose" data-reveal>
       <p>This project develops a full 3D computational model of a baffled shell-and-tube heat exchanger in COMSOL Multiphysics. It studies how tube-bundle geometry and shell-side baffles control the coupled hydrodynamic and thermal behaviour of the exchanger, including velocity redistribution, pressure loss, mixing, wall heat transfer and the temperature evolution of both fluid streams.</p>
       <p>I created the shell, tube bundle, nozzles and multiple baffles; separated water, air and metallic wall domains; assigned material properties; and coupled turbulent k–ε flow with heat transfer through the fluid and solid regions. Explicit selections were used to organize inlets, outlets, interfaces, baffles and interior walls. The model was meshed and post-processed using velocity, pressure, temperature, streamlines, wall-resolution and wall-lift-off diagnostics.</p>
       <p>The model shows how baffles force repeated cross-flow through the tube bundle, increasing local mixing while generating pressure losses. The displayed shell-side case has an inlet air velocity of 1 m/s, local velocities around 1.2–1.3 m/s in restricted regions, and an approximate shell-side pressure difference of 10.5 Pa. Thermal plots show cold air warming from its 5 °C inlet condition as it exchanges heat with 80 °C water through the steel wall.</p>
@@ -119,7 +120,7 @@
     </div>
   </div>
 </section>
-<section class="videos" aria-labelledby="mv-title"><div class="wrap"><h2 id="mv-title" class="section-title">More videos.</h2><ul class="video-grid"><li><figure><video controls playsinline preload="metadata" poster="../../../media/video/clip-li-exchanger.jpg"><source src="../../../media/video/clip-li-exchanger.mp4" type="video/mp4"></video><figcaption>Shell and tube heat exchanger in COMSOL</figcaption></figure></li></ul></div></section>
+<section class="videos" aria-labelledby="mv-title"><div class="wrap"><h2 id="mv-title" class="section-title">More videos.</h2><ul class="video-grid" data-reveal><li><figure><video controls playsinline preload="metadata" poster="../../../media/video/clip-li-exchanger.jpg"><source src="../../../media/video/clip-li-exchanger.mp4" type="video/mp4"></video><figcaption>Shell and tube heat exchanger in COMSOL</figcaption></figure></li></ul></div></section>
 </main>
 <footer class="end" id="contact">
   <div class="wrap">
