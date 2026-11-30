@@ -390,3 +390,21 @@ main > section:nth-of-type(even) .flow-steps li { background: var(--paper); }
 }
 
 .play { left: auto; right: 1rem; }
+
+/* ===== v4: larger portrait, portrait hero on every page ===== */
+.hero-main .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(1rem, 3vw, 3rem); }
+.hero-portrait { width: min(100%, 780px); margin-right: calc(-1 * clamp(0rem, 3vw, 3rem)); }
+.hero-portrait .ring { left: 5%; right: 5%; bottom: 12%; }
+.hero-sub { min-height: min(80vh, 780px); }
+.hero-sub .hero-claim { font-size: clamp(2.4rem, 4.8vw, 4.6rem); line-height: 1.05; }
+.hero-sub .hero-lede { font-size: clamp(1.05rem, 1.4vw, 1.3rem); }
+.hero-sub .hero-portrait { width: min(100%, 640px); }
+.hero-main .hero-name a { color: inherit; display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; }
+.hero-main .hero-name a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.hero-main .page-meta { color: rgba(255,255,255,.7); margin-top: 1.25rem; }
+.line { padding-bottom: .12em; margin-bottom: -.06em; }
+@media (max-width: 900px) {
+  .hero-main .hero-grid { grid-template-columns: 1fr; }
+  .hero-portrait, .hero-sub .hero-portrait { width: min(94%, 560px); margin-right: 0; }
+  .hero-sub { min-height: 0; }
+}
