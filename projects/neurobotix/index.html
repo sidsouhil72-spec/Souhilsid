@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neurobotix Planner, Souhil Sid</title>
+<meta name="description" content="Patient specific planning software for brain aneurysm treatment: 3D vessel reconstruction, GPU blood flow, microcatheter selection, live navigation, coiling and a full report, all from the patient’s own scan.">
+<meta property="og:title" content="Neurobotix Planner, Souhil Sid">
+<meta property="og:description" content="Patient specific planning software for brain aneurysm treatment: 3D vessel reconstruction, GPU blood flow, microcatheter selection, live navigation, coiling and a full report, all from the patient’s own scan.">
+<meta property="og:image" content="https://sidsouhil72-spec.github.io/Souhilsid/media/souhil-sid.jpg">
+<link rel="icon" href="../../favicon.svg">
+<link rel="preload" href="../../fonts/plex-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css?v=a9e501c6">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="bar-name" href="../../">Souhil Sid</a>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="../../#roles">Roles</a>
+    <a href="../../projects/">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="modes" role="group" aria-label="Colour mode">
+    <button type="button" data-mode="light" aria-label="Light mode"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-sun"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></button>
+    <button type="button" data-mode="dark" aria-label="Dark mode"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-moon"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg></button>
+    <button type="button" data-mode="auto" aria-label="Match my device"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-monitor"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="20" height="14" x="2" y="3" rx="2" />
+  <line x1="8" x2="16" y1="21" y2="21" />
+  <line x1="12" x2="12" y1="17" y2="21" />
+</svg></button>
+  </div>
+</header>
+<div class="progress" aria-hidden="true"><span></span></div>
+<main id="main">
+<section class="hero page-hero">
+  <div class="wrap">
+    <p class="hero-name">Project</p>
+    <h1 class="hero-claim">Neurobotix Planner</h1>
+    <p class="hero-lede">Patient specific planning software for brain aneurysm treatment: 3D vessel reconstruction, GPU blood flow, microcatheter selection, live navigation, coiling and a full report, all from the patient’s own scan.</p>
+  </div>
+</section>
+<figure class="wide-media wrap"><img src="../../media/nbx-cover.jpg" alt="Neurobotix Planner"></figure>
+<section class="arch" aria-labelledby="arch-title"><div class="wrap">
+  <h2 id="arch-title" class="section-title">How it works.</h2>
+  <p class="section-lede">What goes in, what happens at each stage, and what comes out.</p>
+  <div class="blueprint">
+    <div class="arch-grid">
+      <div class="arch-col arch-in"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-in"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m10 17 5-5-5-5" />
+  <path d="M15 12H3" />
+  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+</svg><span>Inputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-scan"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+</svg></span><span><strong>CTA or 3D-RA scan</strong><small>DICOM or NIfTI</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-database"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+  <path d="M3 12A9 3 0 0 0 21 12" />
+</svg></span><span><strong>Device library</strong><small>Measured stiffness of 5 microcatheters</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-mouse-pointer-click"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 4.1 12 6" />
+  <path d="m5.1 8-2.9-.8" />
+  <path d="m6 12-1.9 2" />
+  <path d="M7.2 2.2 8 5.1" />
+  <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+</svg></span><span><strong>Physician input</strong><small>Target, route, live controls</small></span></li></ul></div>
+      <div class="arch-col arch-mid"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-workflow"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</svg><span>Pipeline</span></h3><ol class="arch-flow" data-reveal><li><span class="arch-n">1</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-layers"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+</svg></span><span class="arch-body"><strong>Segmentation + reconstruction</strong><span class="arch-gives">Sub voxel vessel surface, centrelines</span><span class="arch-tool">Python, TotalSegmentator</span></span></li><li><span class="arch-n">2</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-ruler"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+  <path d="m14.5 12.5 2-2" />
+  <path d="m11.5 9.5 2-2" />
+  <path d="m8.5 6.5 2-2" />
+  <path d="m17.5 15.5 2-2" />
+</svg></span><span class="arch-body"><strong>Aneurysm morphology</strong><span class="arch-gives">Neck, dome, height, volume, ratios</span><span class="arch-tool">Geometry engine</span></span></li><li><span class="arch-n">3</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-activity"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" />
+</svg></span><span class="arch-body"><strong>Blood flow</strong><span class="arch-gives">Wall shear stress, streamlines</span><span class="arch-tool">Lattice Boltzmann on CUDA</span></span></li><li><span class="arch-n">4</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-route"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H15" />
+  <circle cx="18" cy="19" r="3" />
+  <circle cx="6" cy="5" r="3" />
+</svg></span><span class="arch-body"><strong>Route + catheter ranking</strong><span class="arch-gives">Recommended microcatheter</span><span class="arch-tool">Rod mechanics</span></span></li><li><span class="arch-n">5</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-gamepad-2"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="6" x2="10" y1="11" y2="11" />
+  <line x1="8" x2="8" y1="9" y2="13" />
+  <line x1="15" x2="15.01" y1="12" y2="12" />
+  <line x1="18" x2="18.01" y1="10" y2="10" />
+  <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" />
+</svg></span><span class="arch-body"><strong>Live navigation</strong><span class="arch-gives">Catheter shape and wall forces at 20–30 fps</span><span class="arch-tool">FastAPI, WebSocket, three.js</span></span></li><li><span class="arch-n">6</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-circle-dot"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="1" />
+  <circle cx="12" cy="12" r="10" />
+</svg></span><span class="arch-body"><strong>Coiling</strong><span class="arch-gives">Packing density vs 24 % target</span><span class="arch-tool">XPBD Cosserat rods</span></span></li><li><span class="arch-n">7</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg></span><span class="arch-body"><strong>Report</strong><span class="arch-gives">14 page PDF + data package</span><span class="arch-tool">Report engine</span></span></li></ol></div>
+      <div class="arch-col arch-out"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-out"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m16 17 5-5-5-5" />
+  <path d="M21 12H9" />
+  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+</svg><span>Outputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-target"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg></span><span><strong>Recommended device and route</strong><small>Before the procedure</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-activity"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" />
+</svg></span><span><strong>Flow and risk maps</strong><small>Low shear areas</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg></span><span><strong>Patient report</strong><small>For the treating team</small></span></li></ul></div>
+    </div>
+    <p class="arch-loop"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-refresh-cw"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+  <path d="M21 3v5h-5" />
+  <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+  <path d="M8 16H3v5" />
+</svg><span>The physician can change the target, device or technique at any step and the downstream results are recomputed.</span></p>
+  </div>
+  <h3 class="sub-title arch-table-title">Data flow, stage by stage</h3>
+  <div class="table-wrap"><table class="flow-table">
+    <thead><tr><th scope="col" class="num">#</th><th scope="col">Stage</th><th scope="col">Takes in</th><th scope="col">Gives out</th><th scope="col">Tool</th></tr></thead>
+    <tbody><tr><td class="num">1</td><th scope="row">Segmentation + reconstruction</th><td data-label="Takes in">Scan</td><td data-label="Gives out">Sub voxel vessel surface, centrelines</td><td data-label="Tool">Python, TotalSegmentator</td></tr><tr><td class="num">2</td><th scope="row">Aneurysm morphology</th><td data-label="Takes in">Surface</td><td data-label="Gives out">Neck, dome, height, volume, ratios</td><td data-label="Tool">Geometry engine</td></tr><tr><td class="num">3</td><th scope="row">Blood flow</th><td data-label="Takes in">Vessels + pulsatile inflow</td><td data-label="Gives out">Wall shear stress, streamlines</td><td data-label="Tool">Lattice Boltzmann on CUDA</td></tr><tr><td class="num">4</td><th scope="row">Route + catheter ranking</th><td data-label="Takes in">Centrelines + device stiffness</td><td data-label="Gives out">Recommended microcatheter</td><td data-label="Tool">Rod mechanics</td></tr><tr><td class="num">5</td><th scope="row">Live navigation</th><td data-label="Takes in">Push, pull, twist</td><td data-label="Gives out">Catheter shape and wall forces at 20–30 fps</td><td data-label="Tool">FastAPI, WebSocket, three.js</td></tr><tr><td class="num">6</td><th scope="row">Coiling</th><td data-label="Takes in">Coil choice</td><td data-label="Gives out">Packing density vs 24 % target</td><td data-label="Tool">XPBD Cosserat rods</td></tr><tr><td class="num">7</td><th scope="row">Report</th><td data-label="Takes in">All results</td><td data-label="Gives out">14 page PDF + data package</td><td data-label="Tool">Report engine</td></tr></tbody>
+  </table></div>
+</div></section>
+<section class="about">
+  <div class="wrap two">
+    <h2 class="section-title">The work.</h2>
+    <div class="prose" data-reveal>
+      <p>Brain aneurysms are treated by steering a microcatheter from the groin to the brain and filling the aneurysm with coils. The anatomy is different in every patient, the physician sees it only as 2D X-ray images, and the choice of catheter is often made by trial and error during the procedure.</p>
+      <p>I designed and built the Neurobotix Planner software on my own, end to end: imaging, segmentation, geometry, physics, blood flow, navigation, coiling, the browser interface and the PDF report. It runs locally on a GPU workstation and opens in the browser.</p>
+      <p>From a CTA or 3D rotational angiography scan it reconstructs the vessels to sub voxel accuracy, measures the aneurysm, computes pulsatile blood flow on the GPU with a lattice Boltzmann solver, drives every microcatheter with measured stiffness along the patient’s own route to recommend one, lets the physician navigate live at 20 to 30 frames per second, simulates coil deployment against a 24 percent packing target, and exports a 14 page report.</p>
+      <p>For full route patients it builds the whole path automatically, about 1,000 mm from the right femoral artery through the aorta and arch into the carotid and up to the aneurysm, with live simulated fluoroscopy in AP, LAO, RAO and lateral views.</p>
+      <p>It is a research prototype for trained neurointerventional professionals and is not cleared for clinical use. Forces have not been validated against patient measurements, and blood flow has not been validated against 4D flow MRI.</p>
+      <h3 class="sub-title">How I built it</h3>
+      <ol class="steps"><li>Import DICOM or NIfTI scans, de-identify them and check the geometry.</li><li>Reconstruct a smooth sub voxel vessel surface, centrelines, inlets and outlets in one click.</li><li>Detect the aneurysm and measure neck, height, dome, maximum size, volume and aspect ratios.</li><li>Compute pulsatile blood flow with a D3Q19 lattice Boltzmann solver on the GPU: wall shear stress, streamlines, low shear area.</li><li>Drive every microcatheter with measured stiffness along the route and rank them by push force and trackability.</li><li>Navigate live with mouse, keyboard or a game controller, with wall contact forces shown on the catheter.</li><li>Deploy coils with real time Cosserat rod mechanics and track packing density against the 24 percent target.</li><li>Export a designed 14 page PDF report and a data package.</li></ol>
+
+      <h3 class="sub-title">Tools</h3>
+      <p>Python, FastAPI, WebSocket, three.js, CUDA, Lattice Boltzmann (D3Q19), Cosserat rod mechanics (XPBD), TotalSegmentator, SQLite, pytest.</p>
+
+    </div>
+  </div>
+</section>
+
+<section class="results" aria-labelledby="rs-title"><div class="wrap">
+  <h2 id="rs-title" class="section-title">Results.</h2>
+  <p class="section-lede">Reconstruction is validated blind on 24 real patients from the AneuRisk 3D-RA library. Physics and code are verified against analytic references. The end-to-end case below is patient C0074b, an MCA bifurcation aneurysm.</p>
+  <ul class="kpis" data-reveal><li><strong>0.106 mm</strong><span>Median surface error vs expert models, 24 patients</span></li><li><strong>0.920</strong><span>Median Dice vs expert lumen labels</span></li><li><strong>21 / 21</strong><span>Code verification tests passed</span></li><li><strong>53 s</strong><span>Pulsatile blood flow on a laptop GPU</span></li><li><strong>~1,000 mm</strong><span>Groin to aneurysm route, built automatically</span></li><li><strong>20–30 fps</strong><span>Live catheter navigation</span></li></ul>
+  <div class="chart-grid" data-reveal><figure class="chart-card wide"><figcaption><strong>Reconstruction accuracy on 24 real patients</strong><span>Mean distance from the expert surface to my automatic surface, in mm. Highlighted: C0074b, the case shown on this page.</span></figcaption><svg viewBox="0 0 640 300" class="chart-svg" role="img" aria-label="Reconstruction accuracy on 24 real patients" data-chart><line x1="48" x2="628" y1="244" y2="244" class="grid"/><text x="40" y="248" class="tick" text-anchor="end">0</text><line x1="48" x2="628" y1="187" y2="187" class="grid"/><text x="40" y="191" class="tick" text-anchor="end">0.1</text><line x1="48" x2="628" y1="130" y2="130" class="grid"/><text x="40" y="134" class="tick" text-anchor="end">0.2</text><line x1="48" x2="628" y1="72.99999999999997" y2="72.99999999999997" class="grid"/><text x="40" y="76.99999999999997" class="tick" text-anchor="end">0.3</text><line x1="48" x2="628" y1="16" y2="16" class="grid"/><text x="40" y="20" class="tick" text-anchor="end">0.4</text><rect x="53.38333333333333" y="202.39000000000001" width="13.399999999999999" height="41.609999999999985" rx="3" class="col s0" style="--k:0"><title>C0052, Mean surface distance: 0.073</title></rect><rect x="77.55000000000001" y="198.97" width="13.399999999999999" height="45.03" rx="3" class="col s0" style="--k:1"><title>C0040, Mean surface distance: 0.079</title></rect><rect x="101.71666666666668" y="198.97" width="13.399999999999999" height="45.03" rx="3" class="col s0" style="--k:2"><title>C0051, Mean surface distance: 0.079</title></rect><rect x="125.88333333333334" y="196.69" width="13.399999999999999" height="47.31" rx="3" class="col s0" style="--k:3"><title>C0002, Mean surface distance: 0.083</title></rect><rect x="150.05" y="196.12" width="13.399999999999999" height="47.879999999999995" rx="3" class="col s0" style="--k:4"><title>C0076, Mean surface distance: 0.084</title></rect><rect x="174.21666666666667" y="194.41" width="13.399999999999999" height="49.59" rx="3" class="col s0" style="--k:5"><title>C0004, Mean surface distance: 0.087</title></rect><rect x="198.38333333333333" y="193.84" width="13.399999999999999" height="50.16" rx="3" class="col s0" style="--k:6"><title>C0003, Mean surface distance: 0.088</title></rect><rect x="222.55" y="191.56" width="13.399999999999999" height="52.44" rx="3" class="col s0" style="--k:7"><title>C0074a, Mean surface distance: 0.092</title></rect><rect x="246.71666666666667" y="191.56" width="13.399999999999999" height="52.44" rx="3" class="col s0 hi" style="--k:8"><title>C0074b, Mean surface distance: 0.092</title></rect><rect x="270.8833333333333" y="190.99" width="13.399999999999999" height="53.00999999999999" rx="3" class="col s0" style="--k:9"><title>C0041, Mean surface distance: 0.093</title></rect><rect x="295.05" y="184.72" width="13.399999999999999" height="59.28" rx="3" class="col s0" style="--k:10"><title>C0044, Mean surface distance: 0.104</title></rect><rect x="319.2166666666667" y="184.15" width="13.399999999999999" height="59.849999999999994" rx="3" class="col s0" style="--k:11"><title>C0037, Mean surface distance: 0.105</title></rect><rect x="343.3833333333333" y="183.01000000000002" width="13.399999999999999" height="60.98999999999998" rx="3" class="col s0" style="--k:12"><title>C0049, Mean surface distance: 0.107</title></rect><rect x="367.55" y="183.01000000000002" width="13.399999999999999" height="60.98999999999998" rx="3" class="col s0" style="--k:13"><title>C0075, Mean surface distance: 0.107</title></rect><rect x="391.7166666666667" y="182.44" width="13.399999999999999" height="61.56" rx="3" class="col s0" style="--k:14"><title>C0039, Mean surface distance: 0.108</title></rect><rect x="415.8833333333333" y="176.17000000000002" width="13.399999999999999" height="67.82999999999998" rx="3" class="col s0" style="--k:15"><title>C0036, Mean surface distance: 0.119</title></rect><rect x="440.05" y="173.89000000000001" width="13.399999999999999" height="70.10999999999999" rx="3" class="col s0" style="--k:16"><title>C0038, Mean surface distance: 0.123</title></rect><rect x="464.2166666666667" y="167.62" width="13.399999999999999" height="76.38" rx="3" class="col s0" style="--k:17"><title>C0005, Mean surface distance: 0.134</title></rect><rect x="488.3833333333333" y="158.5" width="13.399999999999999" height="85.5" rx="3" class="col s0" style="--k:18"><title>C0001, Mean surface distance: 0.150</title></rect><rect x="512.55" y="152.8" width="13.399999999999999" height="91.19999999999999" rx="3" class="col s0" style="--k:19"><title>C0008, Mean surface distance: 0.160</title></rect><rect x="536.7166666666667" y="143.68" width="13.399999999999999" height="100.32" rx="3" class="col s0" style="--k:20"><title>C0053, Mean surface distance: 0.176</title></rect><rect x="560.8833333333333" y="139.69" width="13.399999999999999" height="104.31" rx="3" class="col s0" style="--k:21"><title>C0042, Mean surface distance: 0.183</title></rect><rect x="585.0500000000001" y="111.19" width="13.399999999999999" height="132.81" rx="3" class="col s0" style="--k:22"><title>C0018, Mean surface distance: 0.233</title></rect><rect x="609.2166666666667" y="67.30000000000001" width="13.399999999999999" height="176.7" rx="3" class="col s0" style="--k:23"><title>C0035, Mean surface distance: 0.310</title></rect><text x="338" y="292" class="axis-t" text-anchor="middle">Patient (sorted)</text><text transform="translate(12 130) rotate(-90)" class="axis-t" text-anchor="middle">mm</text></svg></figure><figure class="chart-card"><figcaption><strong>Push force to track the route, C0074b</strong><span>Every microcatheter with measured stiffness, driven over the wire along this patient’s 54 mm route. Lowest force is recommended.</span></figcaption><ul class="hb" data-chart><li class="hb-row hi" style="--w:0.6267;--k:0"><span class="hb-label">Echelon 10 (recommended)</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">188<small> mN</small></span></li><li class="hb-row" style="--w:0.7100;--k:1"><span class="hb-label">Echelon 14</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">213<small> mN</small></span></li><li class="hb-row" style="--w:0.7300;--k:2"><span class="hb-label">Excelsior SL-10</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">219<small> mN</small></span></li><li class="hb-row" style="--w:0.8233;--k:3"><span class="hb-label">Headway 17</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">247<small> mN</small></span></li><li class="hb-row" style="--w:0.9833;--k:4"><span class="hb-label">Excelsior XT-17</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">295<small> mN</small></span></li></ul></figure><figure class="chart-card"><figcaption><strong>Wall shear stress, aneurysm sac vs parent artery</strong><span>Time averaged wall shear stress from the GPU blood flow solution, C0074b.</span></figcaption><ul class="hb" data-chart><li class="hb-row" style="--w:0.8467;--k:0"><span class="hb-label">Parent artery</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">1.27<small> Pa</small></span></li><li class="hb-row hi" style="--w:0.0733;--k:1"><span class="hb-label">Aneurysm sac</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">0.11<small> Pa</small></span></li></ul></figure><figure class="chart-card"><figcaption><strong>Validation at a glance</strong></figcaption><ul class="rings" data-chart><li style="--v:0.92;--k:0"><span class="ring-wrap"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="r-bg"/><circle cx="60" cy="60" r="50" class="r-fg" pathLength="1"/></svg><strong>0.92</strong></span><span class="ring-lab">Dice vs expert lumen, 24 patients</span></li><li style="--v:0.964;--k:1"><span class="ring-wrap"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="r-bg"/><circle cx="60" cy="60" r="50" class="r-fg" pathLength="1"/></svg><strong>0.96</strong></span><span class="ring-lab">Aorta Dice vs expert, full route</span></li><li style="--v:1;--k:2"><span class="ring-wrap"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="r-bg"/><circle cx="60" cy="60" r="50" class="r-fg" pathLength="1"/></svg><strong>21/21</strong></span><span class="ring-lab">Code verification tests</span></li><li style="--v:0.8571428571428571;--k:3"><span class="ring-wrap"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="r-bg"/><circle cx="60" cy="60" r="50" class="r-fg" pathLength="1"/></svg><strong>12/14</strong></span><span class="ring-lab">Automatic full route cases passed</span></li></ul></figure><figure class="chart-card"><figcaption><strong>Automatic routes on head and neck CTAs</strong><span>Arch to carotid to aneurysm, no hand placed points. All passed fully inside the lumen.</span></figcaption><ul class="hb" data-chart><li class="hb-row" style="--w:0.7442;--k:0"><span class="hb-label">Case 117, right MCA</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">372<small> mm</small></span></li><li class="hb-row" style="--w:0.6152;--k:1"><span class="hb-label">Case 029, right ICA</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">308<small> mm</small></span></li><li class="hb-row" style="--w:0.5624;--k:2"><span class="hb-label">Case 050, right MCA</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">281<small> mm</small></span></li><li class="hb-row" style="--w:0.4036;--k:3"><span class="hb-label">Case 008, left MCA</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">202<small> mm</small></span></li><li class="hb-row" style="--w:0.4004;--k:4"><span class="hb-label">Case 085, left ICA</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">200<small> mm</small></span></li><li class="hb-row" style="--w:0.3846;--k:5"><span class="hb-label">Case 033, left ICA</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">192<small> mm</small></span></li><li class="hb-row" style="--w:0.3498;--k:6"><span class="hb-label">Case 030, left ICA</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">175<small> mm</small></span></li><li class="hb-row" style="--w:0.3058;--k:7"><span class="hb-label">Case 012, right ICA</span><span class="hb-track"><span class="hb-bar"></span></span><span class="hb-val">153<small> mm</small></span></li></ul></figure><figure class="chart-card"><figcaption><strong>Aorta segmentation vs expert labels</strong><span>Dice on body CTAs, femoral to left common carotid route.</span></figcaption><svg viewBox="0 0 640 300" class="chart-svg" role="img" aria-label="Aorta segmentation vs expert labels" data-chart><line x1="48" x2="628" y1="244" y2="244" class="grid"/><text x="40" y="248" class="tick" text-anchor="end">0</text><line x1="48" x2="628" y1="187" y2="187" class="grid"/><text x="40" y="191" class="tick" text-anchor="end">0.25</text><line x1="48" x2="628" y1="130" y2="130" class="grid"/><text x="40" y="134" class="tick" text-anchor="end">0.5</text><line x1="48" x2="628" y1="73" y2="73" class="grid"/><text x="40" y="77" class="tick" text-anchor="end">0.75</text><line x1="48" x2="628" y1="16" y2="16" class="grid"/><text x="40" y="20" class="tick" text-anchor="end">1</text><rect x="85" y="33.214" width="42" height="210.786" rx="3" class="col s0" style="--k:0"><title>Old_01, Dice: 0.924</title></rect><text x="106" y="27.214" class="vlab" text-anchor="middle">0.924</text><text x="106" y="264" class="xlab" text-anchor="middle">Old_01</text><rect x="201" y="23.45559999999999" width="42" height="220.5444" rx="3" class="col s0" style="--k:1"><title>Old_03, Dice: 0.967</title></rect><text x="222" y="17.45559999999999" class="vlab" text-anchor="middle">0.967</text><text x="222" y="264" class="xlab" text-anchor="middle">Old_03</text><rect x="317" y="26.26000000000001" width="42" height="217.73999999999998" rx="3" class="col s0" style="--k:2"><title>Old_04, Dice: 0.955</title></rect><text x="338" y="20.26000000000001" class="vlab" text-anchor="middle">0.955</text><text x="338" y="264" class="xlab" text-anchor="middle">Old_04</text><rect x="433" y="28.653999999999996" width="42" height="215.346" rx="3" class="col s0" style="--k:3"><title>Old_06, Dice: 0.945</title></rect><text x="454" y="22.653999999999996" class="vlab" text-anchor="middle">0.945</text><text x="454" y="264" class="xlab" text-anchor="middle">Old_06</text><rect x="549" y="22.840000000000007" width="42" height="221.16" rx="3" class="col s0" style="--k:4"><title>Old_09, Dice: 0.970</title></rect><text x="570" y="16.840000000000007" class="vlab" text-anchor="middle">0.970</text><text x="570" y="264" class="xlab" text-anchor="middle">Old_09</text></svg></figure></div>
+  <h3 class="sub-title">Blood flow on patient C0074b</h3><div class="table-wrap"><table class="flow-table data-table"><thead><tr><th scope="col">Quantity</th><th scope="col">Value</th></tr></thead><tbody><tr><th scope="row">Fluid nodes</th><td data-label="Value">58,681 at 0.26 mm spacing</td></tr><tr><th scope="row">Solve time</th><td data-label="Value">53 s on an RTX 5070 Laptop GPU</td></tr><tr><th scope="row">Reynolds number</th><td data-label="Value">266</td></tr><tr><th scope="row">Womersley number</th><td data-label="Value">4.6</td></tr><tr><th scope="row">Peak velocity</th><td data-label="Value">0.85 m/s</td></tr><tr><th scope="row">Sac wall shear stress</th><td data-label="Value">0.11 Pa (parent artery 1.27 Pa)</td></tr><tr><th scope="row">Low shear area of the sac</th><td data-label="Value">89 %</td></tr><tr><th scope="row">Solver check</th><td data-label="Value">Poiseuille flow rate error 0.04 %</td></tr></tbody></table></div><h3 class="sub-title">From scan to report</h3><div class="table-wrap"><table class="flow-table data-table"><thead><tr><th scope="col">Step</th><th scope="col">What the physician does</th><th scope="col">What the software computes</th></tr></thead><tbody><tr><th scope="row">1 Patient</th><td data-label="What the physician does">Pick or import a scan</td><td data-label="What the software computes">De-identified study, geometry checks</td></tr><tr><th scope="row">2 Vessels</th><td data-label="What the physician does">Click Reconstruct</td><td data-label="What the software computes">Sub voxel surface, centrelines, inlets and outlets</td></tr><tr><th scope="row">3 Aneurysm</th><td data-label="What the physician does">Accept or click the dome, adjust the neck</td><td data-label="What the software computes">Neck, height, dome, size, volume, ratios, dimension drawings</td></tr><tr><th scope="row">4 Flow</th><td data-label="What the physician does">Compute blood flow, about 1 minute</td><td data-label="What the software computes">Pulsatile GPU CFD: wall shear stress, streamlines, pressure drop</td></tr><tr><th scope="row">5 Plan</th><td data-label="What the physician does">Test all microcatheters</td><td data-label="What the software computes">Each device driven along the route, one recommended</td></tr><tr><th scope="row">6 Navigate</th><td data-label="What the physician does">Push, pull, twist live</td><td data-label="What the software computes">Real time catheter mechanics and wall contact forces</td></tr><tr><th scope="row">7 Coil</th><td data-label="What the physician does">Choose technique, deploy coils</td><td data-label="What the software computes">Coil mechanics, packing density, herniation into the parent</td></tr><tr><th scope="row">8 Report</th><td data-label="What the physician does">Export PDF</td><td data-label="What the software computes">14 page report with every figure and the methods</td></tr></tbody></table></div>
+  <p class="chart-note">Patient images: AneuRisk repository, CC BY-NC 3.0. Full route: head and neck CTA case 099 (Zenodo, CC BY 4.0) and AortaSeg-60 (Zenodo, CC0). Research prototype, not cleared for clinical use.</p>
+</div></section>
+<section class="gallery" aria-labelledby="gal-title"><div class="wrap"><h2 id="gal-title" class="section-title">In pictures.</h2><ul><li><figure><img src="../../media/nbx-angio.jpg" alt="The 3D angiography of patient C0074b in three planes" loading="lazy"><figcaption>The 3D angiography of patient C0074b in three planes</figcaption></figure></li><li><figure><img src="../../media/nbx-vessels.jpg" alt="Reconstructed vessels with the aneurysm in yellow" loading="lazy"><figcaption>Reconstructed vessels with the aneurysm in yellow</figcaption></figure></li><li><figure><img src="../../media/nbx-dimensions.jpg" alt="Automatic aneurysm measurements: neck 6.45 mm, height 5.08 mm, dome 13.10 mm" loading="lazy"><figcaption>Automatic aneurysm measurements: neck 6.45 mm, height 5.08 mm, dome 13.10 mm</figcaption></figure></li><li><figure><img src="../../media/nbx-wss.jpg" alt="Time averaged wall shear stress on the patient’s vessels" loading="lazy"><figcaption>Time averaged wall shear stress on the patient’s vessels</figcaption></figure></li><li><figure><img src="../../media/nbx-streamlines.jpg" alt="Blood flow streamlines at peak systole" loading="lazy"><figcaption>Blood flow streamlines at peak systole</figcaption></figure></li><li><figure><img src="../../media/nbx-inflow.jpg" alt="Pulsatile inflow and wall shear stress distribution" loading="lazy"><figcaption>Pulsatile inflow and wall shear stress distribution</figcaption></figure></li><li><figure><img src="../../media/nbx-route-calibre.jpg" alt="Vessel calibre and tortuosity along the route" loading="lazy"><figcaption>Vessel calibre and tortuosity along the route</figcaption></figure></li><li><figure><img src="../../media/nbx-catheters.jpg" alt="Microcatheter comparison: push force and unsupported trackability" loading="lazy"><figcaption>Microcatheter comparison: push force and unsupported trackability</figcaption></figure></li><li><figure><img src="../../media/nbx-catheter-route.jpg" alt="Recommended microcatheter along the route, coloured by bending moment" loading="lazy"><figcaption>Recommended microcatheter along the route, coloured by bending moment</figcaption></figure></li><li><figure><img src="../../media/nbx-catheter-neck.jpg" alt="Catheter tip at the aneurysm neck" loading="lazy"><figcaption>Catheter tip at the aneurysm neck</figcaption></figure></li><li><figure><img src="../../media/nbx-nav-trace.jpg" alt="Live navigation trace: distance to target, push force, wall contact" loading="lazy"><figcaption>Live navigation trace: distance to target, push force, wall contact</figcaption></figure></li><li><figure><img src="../../media/nbx-coils.jpg" alt="Coils deployed in the aneurysm" loading="lazy"><figcaption>Coils deployed in the aneurysm</figcaption></figure></li><li><figure><img src="../../media/nbx-packing.jpg" alt="Packing density build up, coil by coil, against the 24 % target" loading="lazy"><figcaption>Packing density build up, coil by coil, against the 24 % target</figcaption></figure></li><li><figure><img src="../../media/nbx-fluoro-ap.jpg" alt="Simulated fluoroscopy, AP roadmap, full route patient" loading="lazy"><figcaption>Simulated fluoroscopy, AP roadmap, full route patient</figcaption></figure></li><li><figure><img src="../../media/nbx-fluoro-lao.jpg" alt="Simulated fluoroscopy, LAO 45°, full route patient" loading="lazy"><figcaption>Simulated fluoroscopy, LAO 45°, full route patient</figcaption></figure></li><li><figure><img src="../../media/nbx-ui-navigate.jpg" alt="The Navigate step in the browser interface, on a synthetic test case" loading="lazy"><figcaption>The Navigate step in the browser interface, on a synthetic test case</figcaption></figure></li></ul></div></section></main>
+<footer class="end" id="contact">
+  <div class="wrap">
+    <h2 class="end-title">Let’s build what comes next.</h2>
+    <ul class="contact">
+      <li><a href="mailto:sidsouhil72@gmail.com"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-mail"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</svg><span>sidsouhil72@gmail.com</span></a></li>
+      <li><a href="tel:+97451824927"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-phone"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+</svg><span>+974 5182 4927</span></a></li>
+      <li><a href="https://www.linkedin.com/in/souhil-sid-6a1a7a200" rel="noopener"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a></li>
+
+      
+    </ul>
+    <p class="end-place"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-map-pin"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span>Based in Doha, Qatar, and open to work worldwide.</span></p>
+  </div>
+</footer>
+<script src="../../site.js?v=a9e501c6"></script>
+</body>
+</html>
