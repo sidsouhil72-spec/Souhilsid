@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://sidsouhil72-spec.github.io/Souhilsid/media/souhil-sid.jpg">
 <link rel="icon" href="../../../favicon.svg">
 <link rel="preload" href="../../../fonts/plex-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../../style.css?v=966a7e40">
+<link rel="stylesheet" href="../../../style.css?v=6b3ded82">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
@@ -103,6 +103,249 @@
   </div>
 </section>
 <figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../covers/ceid.jpg"><source src="../../../media/video/ceid.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
+<section class="arch" aria-labelledby="arch-title"><div class="wrap">
+  <h2 id="arch-title" class="section-title">How it works.</h2>
+  <p class="section-lede">What goes in, what happens at each stage, and what comes out.</p>
+  <div class="blueprint">
+    <div class="arch-grid">
+      <div class="arch-col arch-in"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-in"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m10 17 5-5-5-5" />
+  <path d="M15 12H3" />
+  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+</svg><span>Inputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-target"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg></span><span><strong>Objectives + constraints</strong><small>Single or multi objective</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-sliders-horizontal"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" />
+</svg></span><span><strong>Design variables</strong><small>Bounds</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-database"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+  <path d="M3 12A9 3 0 0 0 21 12" />
+</svg></span><span><strong>Prior data</strong><small>Optional cold start</small></span></li></ul></div>
+      <div class="arch-col arch-mid"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-workflow"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</svg><span>Pipeline</span></h3><ol class="arch-flow" data-reveal><li><span class="arch-n">1</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-brain"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 18V5" />
+  <path d="M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4" />
+  <path d="M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294" />
+  <path d="M17.996 5.125a4 4 0 012.526 5.77" />
+  <path d="M18 18a4 4 0 002-7.465" />
+  <path d="M19.967 17.482a4 4 0 11-7.967.517 4 4 0 11-7.967-.517" />
+  <path d="M6 18a4 4 0 01-2-7.465" />
+  <path d="M6.004 5.125a4 4 0 00-2.526 5.77" />
+</svg></span><span class="arch-body"><strong>Surrogate model</strong><span class="arch-gives">Gaussian process</span><span class="arch-tool">BoTorch</span></span></li><li><span class="arch-n">2</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-sparkles"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg></span><span class="arch-body"><strong>Acquisition</strong><span class="arch-gives">Next candidate</span><span class="arch-tool">EI, PI, SAASBO</span></span></li><li><span class="arch-n">3</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-network"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect x="16" y="16" width="6" height="6" rx="1" />
+  <rect x="2" y="16" width="6" height="6" rx="1" />
+  <rect x="9" y="2" width="6" height="6" rx="1" />
+  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+  <path d="M12 12V8" />
+</svg></span><span class="arch-body"><strong>Evaluator router</strong><span class="arch-gives">Job for the right simulator</span><span class="arch-tool">CEID evaluator API</span></span></li><li><span class="arch-n">4</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-factory"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 16h.01" />
+  <path d="M16 16h.01" />
+  <path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z" />
+  <path d="M8 16h.01" />
+</svg></span><span class="arch-body"><strong>Simulation</strong><span class="arch-gives">Property, process, energy or LCA result</span><span class="arch-tool">HYSYS, Aspen Plus, openLCA, FactSage, AMS, COSMO-RS</span></span></li><li><span class="arch-n">5</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-filter"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z" />
+</svg></span><span class="arch-body"><strong>Pareto + constraints</strong><span class="arch-gives">Feasible front</span><span class="arch-tool">Multi objective search</span></span></li></ol></div>
+      <div class="arch-col arch-out"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-out"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m16 17 5-5-5-5" />
+  <path d="M21 12H9" />
+  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+</svg><span>Outputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-trophy"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" />
+</svg></span><span><strong>Optimal designs</strong><small>Pareto front</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chart-line"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="m19 9-5 5-4-4-3 3" />
+</svg></span><span><strong>Convergence history</strong><small>Every trial logged</small></span></li></ul></div>
+    </div>
+    <p class="arch-loop"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-refresh-cw"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+  <path d="M21 3v5h-5" />
+  <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+  <path d="M8 16H3v5" />
+</svg><span>Every simulator result updates the surrogate, which picks the next candidate.</span></p>
+  </div>
+  <h3 class="sub-title arch-table-title">Data flow, stage by stage</h3>
+  <div class="table-wrap"><table class="flow-table">
+    <thead><tr><th scope="col" class="num">#</th><th scope="col">Stage</th><th scope="col">Takes in</th><th scope="col">Gives out</th><th scope="col">Tool</th></tr></thead>
+    <tbody><tr><td class="num">1</td><th scope="row">Surrogate model</th><td data-label="Takes in">Data so far</td><td data-label="Gives out">Gaussian process</td><td data-label="Tool">BoTorch</td></tr><tr><td class="num">2</td><th scope="row">Acquisition</th><td data-label="Takes in">Surrogate</td><td data-label="Gives out">Next candidate</td><td data-label="Tool">EI, PI, SAASBO</td></tr><tr><td class="num">3</td><th scope="row">Evaluator router</th><td data-label="Takes in">Candidate</td><td data-label="Gives out">Job for the right simulator</td><td data-label="Tool">CEID evaluator API</td></tr><tr><td class="num">4</td><th scope="row">Simulation</th><td data-label="Takes in">Job</td><td data-label="Gives out">Property, process, energy or LCA result</td><td data-label="Tool">HYSYS, Aspen Plus, openLCA, FactSage, AMS, COSMO-RS</td></tr><tr><td class="num">5</td><th scope="row">Pareto + constraints</th><td data-label="Takes in">Results</td><td data-label="Gives out">Feasible front</td><td data-label="Tool">Multi objective search</td></tr></tbody>
+  </table></div>
+</div></section>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
@@ -203,6 +446,6 @@
 </svg><span>Based in Doha, Qatar, and open to work worldwide.</span></p>
   </div>
 </footer>
-<script src="../../../site.js?v=966a7e40"></script>
+<script src="../../../site.js?v=6b3ded82"></script>
 </body>
 </html>

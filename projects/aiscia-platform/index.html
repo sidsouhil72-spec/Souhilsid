@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://sidsouhil72-spec.github.io/Souhilsid/media/souhil-sid.jpg">
 <link rel="icon" href="../../favicon.svg">
 <link rel="preload" href="../../fonts/plex-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../style.css?v=966a7e40">
+<link rel="stylesheet" href="../../style.css?v=6b3ded82">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
@@ -87,6 +87,237 @@
   </div>
 </section>
 <figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../covers/aiscia-platform.jpg"><source src="../../media/video/aiscia-platform.mp4" type="video/mp4"></video><figcaption>Project demo</figcaption></figure>
+<section class="arch" aria-labelledby="arch-title"><div class="wrap">
+  <h2 id="arch-title" class="section-title">How it works.</h2>
+  <p class="section-lede">What goes in, what happens at each stage, and what comes out.</p>
+  <div class="blueprint">
+    <div class="arch-grid">
+      <div class="arch-col arch-in"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-in"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m10 17 5-5-5-5" />
+  <path d="M15 12H3" />
+  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+</svg><span>Inputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-upload"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v12" />
+  <path d="m17 8-5-5-5 5" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+</svg></span><span><strong>Researcher data</strong><small>CSV / Excel</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-mouse-pointer-click"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 4.1 12 6" />
+  <path d="m5.1 8-2.9-.8" />
+  <path d="m6 12-1.9 2" />
+  <path d="M7.2 2.2 8 5.1" />
+  <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+</svg></span><span><strong>Choices</strong><small>Target, features, model</small></span></li></ul></div>
+      <div class="arch-col arch-mid"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-workflow"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</svg><span>Pipeline</span></h3><ol class="arch-flow" data-reveal><li><span class="arch-n">1</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-database"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+  <path d="M3 12A9 3 0 0 0 21 12" />
+</svg></span><span class="arch-body"><strong>Upload + storage</strong><span class="arch-gives">Dataset</span><span class="arch-tool">Flask, MySQL</span></span></li><li><span class="arch-n">2</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-brain"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 18V5" />
+  <path d="M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4" />
+  <path d="M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294" />
+  <path d="M17.996 5.125a4 4 0 012.526 5.77" />
+  <path d="M18 18a4 4 0 002-7.465" />
+  <path d="M19.967 17.482a4 4 0 11-7.967.517 4 4 0 11-7.967-.517" />
+  <path d="M6 18a4 4 0 01-2-7.465" />
+  <path d="M6.004 5.125a4 4 0 00-2.526 5.77" />
+</svg></span><span class="arch-body"><strong>Training</strong><span class="arch-gives">Trained models</span><span class="arch-tool">Python ML</span></span></li><li><span class="arch-n">3</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chart-column"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg></span><span class="arch-body"><strong>Evaluation</strong><span class="arch-gives">Metrics, reports</span><span class="arch-tool">Dashboards</span></span></li><li><span class="arch-n">4</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-calculator"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="16" height="20" x="4" y="2" rx="2" />
+  <line x1="8" x2="16" y1="6" y2="6" />
+  <line x1="16" x2="16" y1="14" y2="18" />
+  <path d="M16 10h.01" />
+  <path d="M12 10h.01" />
+  <path d="M8 10h.01" />
+  <path d="M12 14h.01" />
+  <path d="M8 14h.01" />
+  <path d="M12 18h.01" />
+  <path d="M8 18h.01" />
+</svg></span><span class="arch-body"><strong>Prediction</strong><span class="arch-gives">Single and batch predictions</span><span class="arch-tool">REST APIs</span></span></li><li><span class="arch-n">5</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-target"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg></span><span class="arch-body"><strong>Optimization</strong><span class="arch-gives">Best inputs</span><span class="arch-tool">Constrained optimizer</span></span></li></ol></div>
+      <div class="arch-col arch-out"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-out"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m16 17 5-5-5-5" />
+  <path d="M21 12H9" />
+  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+</svg><span>Outputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg></span><span><strong>Reports + dashboards</strong><small>Statistical summaries</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-package"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+  <path d="M12 22V12" />
+  <polyline points="3.29 7 12 12 20.71 7" />
+  <path d="m7.5 4.27 9 5.15" />
+</svg></span><span><strong>Exported models</strong><small>Reusable</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-factory"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 16h.01" />
+  <path d="M16 16h.01" />
+  <path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z" />
+  <path d="M8 16h.01" />
+</svg></span><span><strong>Quality prediction</strong><small>PVC, HDPE, extrusion</small></span></li></ul></div>
+    </div>
+    
+  </div>
+  <h3 class="sub-title arch-table-title">Data flow, stage by stage</h3>
+  <div class="table-wrap"><table class="flow-table">
+    <thead><tr><th scope="col" class="num">#</th><th scope="col">Stage</th><th scope="col">Takes in</th><th scope="col">Gives out</th><th scope="col">Tool</th></tr></thead>
+    <tbody><tr><td class="num">1</td><th scope="row">Upload + storage</th><td data-label="Takes in">File</td><td data-label="Gives out">Dataset</td><td data-label="Tool">Flask, MySQL</td></tr><tr><td class="num">2</td><th scope="row">Training</th><td data-label="Takes in">Dataset, choices</td><td data-label="Gives out">Trained models</td><td data-label="Tool">Python ML</td></tr><tr><td class="num">3</td><th scope="row">Evaluation</th><td data-label="Takes in">Models</td><td data-label="Gives out">Metrics, reports</td><td data-label="Tool">Dashboards</td></tr><tr><td class="num">4</td><th scope="row">Prediction</th><td data-label="Takes in">New inputs</td><td data-label="Gives out">Single and batch predictions</td><td data-label="Tool">REST APIs</td></tr><tr><td class="num">5</td><th scope="row">Optimization</th><td data-label="Takes in">Model + constraints</td><td data-label="Gives out">Best inputs</td><td data-label="Tool">Constrained optimizer</td></tr></tbody>
+  </table></div>
+</div></section>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
@@ -157,6 +388,6 @@
 </svg><span>Based in Doha, Qatar, and open to work worldwide.</span></p>
   </div>
 </footer>
-<script src="../../site.js?v=966a7e40"></script>
+<script src="../../site.js?v=6b3ded82"></script>
 </body>
 </html>

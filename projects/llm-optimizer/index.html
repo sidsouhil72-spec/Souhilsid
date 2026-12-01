@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://sidsouhil72-spec.github.io/Souhilsid/media/souhil-sid.jpg">
 <link rel="icon" href="../../favicon.svg">
 <link rel="preload" href="../../fonts/plex-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../style.css?v=966a7e40">
+<link rel="stylesheet" href="../../style.css?v=6b3ded82">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
@@ -87,6 +87,233 @@
   </div>
 </section>
 <figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../covers/llm-optimizer.jpg"><source src="../../media/video/llm-optimizer.mp4" type="video/mp4"></video><figcaption>Project overview film</figcaption></figure>
+<section class="arch" aria-labelledby="arch-title"><div class="wrap">
+  <h2 id="arch-title" class="section-title">How it works.</h2>
+  <p class="section-lede">What goes in, what happens at each stage, and what comes out.</p>
+  <div class="blueprint">
+    <div class="arch-grid">
+      <div class="arch-col arch-in"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-in"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m10 17 5-5-5-5" />
+  <path d="M15 12H3" />
+  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+</svg><span>Inputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-target"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg></span><span><strong>Design objective</strong><small>Target properties</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-sliders-horizontal"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" />
+</svg></span><span><strong>Search space</strong><small>Variables and bounds</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-history"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" />
+  <path d="M12 7v5l4 2" />
+</svg></span><span><strong>Results so far</strong><small>Every past trial</small></span></li></ul></div>
+      <div class="arch-col arch-mid"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-workflow"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</svg><span>Pipeline</span></h3><ol class="arch-flow" data-reveal><li><span class="arch-n">1</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-square"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+</svg></span><span class="arch-body"><strong>Prompt</strong><span class="arch-gives">Structured context</span><span class="arch-tool">Python</span></span></li><li><span class="arch-n">2</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-sparkles"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg></span><span class="arch-body"><strong>LLM proposal</strong><span class="arch-gives">Next candidates</span><span class="arch-tool">Large language model</span></span></li><li><span class="arch-n">3</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-calculator"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="16" height="20" x="4" y="2" rx="2" />
+  <line x1="8" x2="16" y1="6" y2="6" />
+  <line x1="16" x2="16" y1="14" y2="18" />
+  <path d="M16 10h.01" />
+  <path d="M12 10h.01" />
+  <path d="M8 10h.01" />
+  <path d="M12 14h.01" />
+  <path d="M8 14h.01" />
+  <path d="M12 18h.01" />
+  <path d="M8 18h.01" />
+</svg></span><span class="arch-body"><strong>Evaluation</strong><span class="arch-gives">Scores</span><span class="arch-tool">CEID evaluators</span></span></li><li><span class="arch-n">4</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-git-compare"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="18" cy="18" r="3" />
+  <circle cx="6" cy="6" r="3" />
+  <path d="M13 6h3a2 2 0 0 1 2 2v7" />
+  <path d="M11 18H8a2 2 0 0 1-2-2V9" />
+</svg></span><span class="arch-body"><strong>Benchmark</strong><span class="arch-gives">Comparison</span><span class="arch-tool">BoTorch BO, Sobol</span></span></li></ol></div>
+      <div class="arch-col arch-out"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-out"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m16 17 5-5-5-5" />
+  <path d="M21 12H9" />
+  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+</svg><span>Outputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-target"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg></span><span><strong>Design that hits the target</strong><small>In 5 to 6 trials</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chart-column"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg></span><span><strong>Fewer experiments</strong><small>BO needed 10 to 20</small></span></li></ul></div>
+    </div>
+    <p class="arch-loop"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-refresh-cw"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+  <path d="M21 3v5h-5" />
+  <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+  <path d="M8 16H3v5" />
+</svg><span>Each new score is added to the history and the LLM proposes again.</span></p>
+  </div>
+  <h3 class="sub-title arch-table-title">Data flow, stage by stage</h3>
+  <div class="table-wrap"><table class="flow-table">
+    <thead><tr><th scope="col" class="num">#</th><th scope="col">Stage</th><th scope="col">Takes in</th><th scope="col">Gives out</th><th scope="col">Tool</th></tr></thead>
+    <tbody><tr><td class="num">1</td><th scope="row">Prompt</th><td data-label="Takes in">Objective + history</td><td data-label="Gives out">Structured context</td><td data-label="Tool">Python</td></tr><tr><td class="num">2</td><th scope="row">LLM proposal</th><td data-label="Takes in">Context</td><td data-label="Gives out">Next candidates</td><td data-label="Tool">Large language model</td></tr><tr><td class="num">3</td><th scope="row">Evaluation</th><td data-label="Takes in">Candidates</td><td data-label="Gives out">Scores</td><td data-label="Tool">CEID evaluators</td></tr><tr><td class="num">4</td><th scope="row">Benchmark</th><td data-label="Takes in">Trials to target</td><td data-label="Gives out">Comparison</td><td data-label="Tool">BoTorch BO, Sobol</td></tr></tbody>
+  </table></div>
+</div></section>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
@@ -157,6 +384,6 @@
 </svg><span>Based in Doha, Qatar, and open to work worldwide.</span></p>
   </div>
 </footer>
-<script src="../../site.js?v=966a7e40"></script>
+<script src="../../site.js?v=6b3ded82"></script>
 </body>
 </html>

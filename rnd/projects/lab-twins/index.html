@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://sidsouhil72-spec.github.io/Souhilsid/media/souhil-sid.jpg">
 <link rel="icon" href="../../../favicon.svg">
 <link rel="preload" href="../../../fonts/plex-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../../style.css?v=966a7e40">
+<link rel="stylesheet" href="../../../style.css?v=6b3ded82">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
@@ -103,6 +103,223 @@
   </div>
 </section>
 <figure class="wide-media wrap"><video controls playsinline preload="metadata" poster="../../../covers/lab-twins.jpg"><source src="../../../media/video/clip-labtwin-web.mp4" type="video/mp4"></video><figcaption>Web digital twin of the laboratory robot</figcaption></figure>
+<section class="arch" aria-labelledby="arch-title"><div class="wrap">
+  <h2 id="arch-title" class="section-title">How it works.</h2>
+  <p class="section-lede">What goes in, what happens at each stage, and what comes out.</p>
+  <div class="blueprint">
+    <div class="arch-grid">
+      <div class="arch-col arch-in"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-in"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m10 17 5-5-5-5" />
+  <path d="M15 12H3" />
+  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+</svg><span>Inputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-bot"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg></span><span><strong>Robot state</strong><small>Kinematics, pipetting</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-gauge"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12 14 4-4" />
+  <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+</svg></span><span><strong>Sensor readings</strong><small>Live</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-mouse-pointer-click"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 4.1 12 6" />
+  <path d="m5.1 8-2.9-.8" />
+  <path d="m6 12-1.9 2" />
+  <path d="M7.2 2.2 8 5.1" />
+  <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+</svg></span><span><strong>Operator commands</strong><small>From any browser</small></span></li></ul></div>
+      <div class="arch-col arch-mid"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-workflow"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</svg><span>Pipeline</span></h3><ol class="arch-flow" data-reveal><li><span class="arch-n">1</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-radio"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16.247 7.761a6 6 0 0 1 0 8.478" />
+  <path d="M19.075 4.933a10 10 0 0 1 0 14.134" />
+  <path d="M4.925 19.067a10 10 0 0 1 0-14.134" />
+  <path d="M7.753 16.239a6 6 0 0 1 0-8.478" />
+  <circle cx="12" cy="12" r="2" />
+</svg></span><span class="arch-body"><strong>Telemetry</strong><span class="arch-gives">State stream</span><span class="arch-tool">IoT APIs, LiveKit</span></span></li><li><span class="arch-n">2</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-box"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" />
+</svg></span><span class="arch-body"><strong>3D twin</strong><span class="arch-gives">Mirrored robot and experiment</span><span class="arch-tool">Three.js, WebGL</span></span></li><li><span class="arch-n">3</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-send"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+  <path d="m21.854 2.147-10.94 10.939" />
+</svg></span><span class="arch-body"><strong>Command channel</strong><span class="arch-gives">Robot command</span><span class="arch-tool">IoT APIs</span></span></li><li><span class="arch-n">4</span><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-octagon-x"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15 9-6 6" />
+  <path d="M2.586 16.726A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2h6.624a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586z" />
+  <path d="m9 9 6 6" />
+</svg></span><span class="arch-body"><strong>Safety</strong><span class="arch-gives">Robot halted</span><span class="arch-tool">Hardware interlock</span></span></li></ol></div>
+      <div class="arch-col arch-out"><h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-log-out"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m16 17 5-5-5-5" />
+  <path d="M21 12H9" />
+  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+</svg><span>Outputs</span></h3><ul data-reveal><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-monitor"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="20" height="14" x="2" y="3" rx="2" />
+  <line x1="8" x2="16" y1="21" y2="21" />
+  <line x1="12" x2="12" y1="17" y2="21" />
+</svg></span><span><strong>Remote supervision</strong><small>From anywhere</small></span></li><li><span class="arch-ic"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-shield-check"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg></span><span><strong>Validated twin</strong><small>Against real motion and sensors</small></span></li></ul></div>
+    </div>
+    <p class="arch-loop"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-refresh-cw"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+  <path d="M21 3v5h-5" />
+  <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+  <path d="M8 16H3v5" />
+</svg><span>Two-way sync: the twin follows the robot and the robot follows the operator.</span></p>
+  </div>
+  <h3 class="sub-title arch-table-title">Data flow, stage by stage</h3>
+  <div class="table-wrap"><table class="flow-table">
+    <thead><tr><th scope="col" class="num">#</th><th scope="col">Stage</th><th scope="col">Takes in</th><th scope="col">Gives out</th><th scope="col">Tool</th></tr></thead>
+    <tbody><tr><td class="num">1</td><th scope="row">Telemetry</th><td data-label="Takes in">Robot + sensors</td><td data-label="Gives out">State stream</td><td data-label="Tool">IoT APIs, LiveKit</td></tr><tr><td class="num">2</td><th scope="row">3D twin</th><td data-label="Takes in">State stream</td><td data-label="Gives out">Mirrored robot and experiment</td><td data-label="Tool">Three.js, WebGL</td></tr><tr><td class="num">3</td><th scope="row">Command channel</th><td data-label="Takes in">Operator action</td><td data-label="Gives out">Robot command</td><td data-label="Tool">IoT APIs</td></tr><tr><td class="num">4</td><th scope="row">Safety</th><td data-label="Takes in">Emergency stop</td><td data-label="Gives out">Robot halted</td><td data-label="Tool">Hardware interlock</td></tr></tbody>
+  </table></div>
+</div></section>
 <section class="about">
   <div class="wrap two">
     <h2 class="section-title">The work.</h2>
@@ -203,6 +420,6 @@
 </svg><span>Based in Doha, Qatar, and open to work worldwide.</span></p>
   </div>
 </footer>
-<script src="../../../site.js?v=966a7e40"></script>
+<script src="../../../site.js?v=6b3ded82"></script>
 </body>
 </html>
