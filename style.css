@@ -485,3 +485,19 @@ main > section:nth-of-type(even) .flow-steps li { background: var(--paper); }
   .flow-table td[data-label]::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 600; color: var(--ink); opacity: .75; }
   .flow-table tbody tr:last-child > * { border-bottom: 0; }
 }
+
+/* ===== v6: captioned gallery and results tables ===== */
+.gallery figure { margin: 0; height: 100%; display: flex; flex-direction: column; background: var(--paper); }
+.gallery figure img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; }
+.gallery figcaption { font-size: .92rem; color: var(--ink-2); padding: .6rem .2rem 0; line-height: 1.4; }
+.results-tables { padding: clamp(3rem, 6vw, 5rem) 0; background: var(--band); }
+.results-tables .sub-title { margin: 2rem 0 .85rem; }
+.results-tables .sub-title:first-of-type { margin-top: 0; }
+.results-tables .table-wrap { background: var(--paper); }
+.data-table { min-width: 32rem; }
+.data-table td { font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) {
+  .data-table tr { grid-template-columns: 1fr; }
+  .results-tables .table-wrap { background: transparent; }
+  .data-table tr { background: var(--paper); }
+}
